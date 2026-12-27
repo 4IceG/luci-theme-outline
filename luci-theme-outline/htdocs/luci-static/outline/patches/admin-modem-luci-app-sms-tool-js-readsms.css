@@ -1,0 +1,57 @@
+/* PATCH: admin-modem-luci-app-sms-tool-js-readsms (luci-app-sms-tool-js) */
+/* #view #smsTable: silniejsze niż style !important wstrzykiwane przez readsms.js */
+
+[data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable {
+  border: 1px solid var(--border) !important;
+}
+
+[data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr td {
+  background: transparent !important;
+  border-top: 0 !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+[data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+@media (max-width: 47.999rem) {
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable {
+    border: 0 !important;
+  }
+
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr td {
+    border-bottom: 0 !important;
+  }
+
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:last-child {
+    border-bottom: 0 !important;
+  }
+}
+
+/* Co drugi wiersz ciemniejszy (jaśniejszy w trybie ciemnym). 5% = siła efektu */
+[data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:nth-child(odd) td {
+  background: color-mix(in srgb, var(--foreground) 5%, transparent) !important;
+}
+
+/* Telefon: tło na całym wierszu, żeby nie było przerw między polami */
+@media (max-width: 47.999rem) {
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:nth-child(odd) td {
+    background: transparent !important;
+  }
+
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:nth-child(odd) {
+    background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  }
+}
+
+/* Zaokrąglone dolne rogi ostatniego wiersza (promień ramki minus 1px obramowania) */
+@media (min-width: 48rem) {
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:last-child td:first-child {
+    border-bottom-left-radius: calc(var(--radius-base) - 1px);
+  }
+
+  [data-page=admin-modem-luci-app-sms-tool-js-readsms] #view #smsTable tr:last-child td:last-child {
+    border-bottom-right-radius: calc(var(--radius-base) - 1px);
+  }
+}
