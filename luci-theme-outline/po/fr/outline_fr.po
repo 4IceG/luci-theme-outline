@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Vérifie tous les jours à %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Vérifie le %d de chaque mois à %s"
+
+msgid "Checks every %s at %s"
+msgstr "Vérifie chaque semaine : %s à %s"
+
+msgid "Looking up the latest release…"
+msgstr "Recherche de la dernière version…"
+
+msgid "Downloading the package…"
+msgstr "Téléchargement du paquet…"
+
+msgid "Installing…"
+msgstr "Installation…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "Passage de LuCI à Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "Retour de LuCI à Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Suppression du paquet…"
+
+msgid "Deleting leftover files…"
+msgstr "Suppression des fichiers résiduels…"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Another operation is still running."
+msgstr "Une autre opération est toujours en cours."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Ni opkg ni apk n’ont été trouvés sur ce routeur."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Aucune version trouvée. Vérifiez la connexion Internet du routeur et réessayez."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "La dernière version n’a pas de paquet pour le gestionnaire de paquets de ce routeur."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "La version pointe vers une adresse de téléchargement inattendue ; rien n’a été installé."
+
+msgid "The package could not be downloaded."
+msgstr "Le paquet n’a pas pu être téléchargé."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Le paquet téléchargé ne correspondait pas à sa somme de contrôle ; rien n’a été installé."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Le gestionnaire de paquets n’a pas pu installer le paquet. Consultez le journal ci-dessous."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Le gestionnaire de paquets n’a pas pu supprimer le paquet. Consultez le journal ci-dessous."
+
+msgid "The operation could not be started."
+msgstr "L’opération n’a pas pu être démarrée."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Updating Outline"
+msgstr "Mise à jour d’Outline"
+
+msgid "Uninstalling Outline"
+msgstr "Désinstallation d’Outline"
+
+msgid "Removing Outline completely"
+msgstr "Suppression complète d’Outline"
+
+msgid "Working…"
+msgstr "Traitement en cours…"
+
+msgid "The operation failed (%s)."
+msgstr "L’opération a échoué (%s)."
+
+msgid "Checking for updates failed."
+msgstr "La recherche de mises à jour a échoué."
+
+msgid "Reload"
+msgstr "Recharger"
+
+msgid "Continue"
+msgstr "Continuer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "no answer from the router"
+msgstr "aucune réponse du routeur"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Les mises à jour automatiques n’ont pas pu être modifiées : %s"
+
+msgid "Checking…"
+msgstr "Vérification…"
+
+msgid "No release found"
+msgstr "Aucune version trouvée"
+
+msgid "Update available"
+msgstr "Mise à jour disponible"
+
+msgid "Up to date"
+msgstr "À jour"
+
+msgid "Not checked yet"
+msgstr "Pas encore vérifié"
+
+msgid "Outline theme"
+msgstr "Thème Outline"
+
+msgid "Outline Theme"
+msgstr "Thème Outline"
+
+msgid "installed by hand"
+msgstr "installé manuellement"
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Inactive"
+msgstr "Inactif"
+
+msgid "Latest release"
+msgstr "Dernière version"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Utiliser Outline comme thème LuCI"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Identique à Système › Système › Langue et style."
+
+msgid "Automatic updates"
+msgstr "Mises à jour automatiques"
+
+msgid "installs newer releases"
+msgstr "installe les versions plus récentes"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Rechercher de nouvelles versions selon un calendrier et les installer"
+
+msgid "Check"
+msgstr "Vérifier"
+
+msgid "Daily"
+msgstr "Quotidienne"
+
+msgid "Weekly"
+msgstr "Hebdomadaire"
+
+msgid "Monthly"
+msgstr "Mensuelle"
+
+msgid "Package"
+msgstr "Paquet"
+
+msgid "Update to %s"
+msgstr "Mettre à jour vers %s"
+
+msgid "Reinstall"
+msgstr "Réinstaller"
+
+msgid "Uninstall"
+msgstr "Désinstaller"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Désinstaller le thème Outline ?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI repasse à Bootstrap et le thème est supprimé. Ses réglages d’apparence et de personnalisation de marque sont conservés, une nouvelle installation les restaure donc."
+
+msgid "Remove Outline completely"
+msgstr "Supprimer complètement Outline"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Désinstalle le thème et supprime /etc/config/outline ainsi que les images de marque téléversées ; LuCI repasse à Bootstrap."
+
+msgid "Remove…"
+msgstr "Supprimer…"
+
+msgid "Remove Outline completely?"
+msgstr "Supprimer complètement Outline ?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Le thème, ses réglages et toutes les images téléversées sont supprimés. Cette action est irréversible."
+
+msgid "Remove everything"
+msgstr "Tout supprimer"
+
+msgid "Package manager: %s"
+msgstr "Gestionnaire de paquets : %s"
+
+msgid "No package manager found"
+msgstr "Aucun gestionnaire de paquets trouvé"
+
+msgid "Last checked %s"
+msgstr "Dernière vérification : %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Le service de réglages n’a pas répondu. Rechargez la page ; si le problème persiste, redémarrez rpcd."
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "Check for updates"
+msgstr "Rechercher des mises à jour"
+
+msgid "Danger zone"
+msgstr "Zone dangereuse"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Clair"
+
+msgid "Dark"
+msgstr "Sombre"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Impossible d’enregistrer les réglages d’apparence : %s"
+
+msgid "Appearance"
+msgstr "Apparence"
+
+msgid "Visual style"
+msgstr "Style visuel"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Barre latérale ou pastilles flottantes en haut"
+
+msgid "Advanced"
+msgstr "Avancé"
+
+msgid "Reset to default"
+msgstr "Rétablir les valeurs par défaut"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline est installé, mais LuCI utilise un autre thème."
+
+msgid "Use Outline"
+msgstr "Utiliser Outline"
+
+msgid "Light theme"
+msgstr "Thème clair"
+
+msgid "Dark theme"
+msgstr "Thème sombre"
+
+msgid "Import %s theme"
+msgstr "Importer le thème %s"
+
+msgid "Copy %s theme"
+msgstr "Copier le thème %s"
+
+msgid "%s theme copied"
+msgstr "Thème %s copié"
+
+msgid "Could not copy to the clipboard"
+msgstr "Impossible de copier dans le presse-papiers"
+
+msgid "Accent"
+msgstr "Accent"
+
+msgid "Background"
+msgstr "Arrière-plan"
+
+msgid "Foreground"
+msgstr "Premier plan"
+
+msgid "Font"
+msgstr "Police"
+
+msgid "Custom"
+msgstr "Personnalisée"
+
+msgid "Installed fonts"
+msgstr "Polices installées"
+
+msgid "Show installed fonts…"
+msgstr "Afficher les polices installées…"
+
+msgid "Use custom font value…"
+msgstr "Utiliser une valeur de police personnalisée…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Le navigateur n’a pas autorisé la lecture des polices installées."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Une liste CSS font-family. La police doit être installée sur l’appareil qui affiche LuCI ; sinon Geist est utilisée."
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Collez une chaîne de thème copiée depuis un autre routeur (outline-theme-v1:…) ou depuis Codex (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Importer le thème"
+
+msgid "Couldn’t import %s theme"
+msgstr "Impossible d’importer le thème %s"
+
+msgid "%s theme imported"
+msgstr "Thème %s importé"
+
+msgid "UI font size"
+msgstr "Taille de police de l’interface"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Ajuster la taille de base utilisée pour l’interface LuCI"
+
+msgid "Content font size"
+msgstr "Taille de police du contenu"
+
+msgid "Adjust the base size used for pages"
+msgstr "Ajuster la taille de base utilisée pour les pages"
+
+msgid "Code font size"
+msgstr "Taille de police du code"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Ajuster la taille de base utilisée pour le code, les journaux et les éditeurs de configuration"
+
+msgid "Reduce motion"
+msgstr "Réduire les animations"
+
+msgid "Reduce animations or match your system"
+msgstr "Réduire les animations ou suivre le système"
+
+msgid "System"
+msgstr "Système"
+
+msgid "On"
+msgstr "Activé"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "Separate light and dark modes"
+msgstr "Modes clair et sombre séparés"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Choisissez un thème, des couleurs et une police pour chacun"
+
+msgid "UI font style"
+msgstr "Style de police de l’interface"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Content font"
+msgstr "Police du contenu"
+
+msgid "Same as UI font"
+msgstr "Identique à la police de l’interface"
+
+msgid "Code font"
+msgstr "Police du code"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Personnalisation de marque"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Échec du téléversement (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Échec du téléversement"
+
+msgid "Generating the icons…"
+msgstr "Génération des icônes…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Impossible d’enregistrer les réglages de marque : %s"
+
+msgid "Earlier"
+msgstr "Précédent"
+
+msgid "Uploading…"
+msgstr "Téléversement…"
+
+msgid "Upload"
+msgstr "Téléverser"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Téléversez une image SVG, PNG, JPG ou WebP"
+
+msgid "Outline (theme default)"
+msgstr "Outline (par défaut du thème)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Barre latérale et page de connexion"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "The theme's icons"
+msgstr "Les icônes du thème"
+
+msgid "Same as the logo"
+msgstr "Identique au logo"
+
+msgid "App icon"
+msgstr "Icône d’application"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Onglet, écran d’accueil et application · toutes les tailles sont générées à partir d’une seule image"
+
+msgid "Brand"
+msgstr "Marque"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Utilisez une image SVG, PNG, JPG ou WebP."
+
+msgid "Could not upload %s: %s"
+msgstr "Impossible de téléverser %s : %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s fait %s ; la limite est de %s."
+
+msgid "Backdrop"
+msgstr "Image d’arrière-plan"
+
+msgid "Picture"
+msgstr "Image"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Derrière toute la fenêtre, floutée sous la couleur de la page"
+
+msgid "Sidebar"
+msgstr "Barre latérale"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Ancrée, flottante sur la page ou avec la page en retrait"
+
+msgid "Navbar"
+msgstr "Barre de navigation"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Pastilles flottantes ou barre en haut"
+
+msgid "Content width"
+msgstr "Largeur du contenu"
+
+msgid "Maximum width of the page content"
+msgstr "Largeur maximale du contenu de la page"
+
+msgid "Blur"
+msgstr "Flou"
+
+msgid "Page colour over it"
+msgstr "Couleur de la page par-dessus"
+
+msgid "Fill"
+msgstr "Remplir"
+
+msgid "Fit"
+msgstr "Ajuster"
+
+msgid "Stretch"
+msgstr "Étirer"
+
+msgid "Tile"
+msgstr "Mosaïque"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Le thème, ses réglages et les images téléversées ; LuCI revient à Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Bienvenue sur %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Connectez-vous pour gérer %s %s."
+
+msgid "Redirecting"
+msgstr "Redirection"
+
+msgid "Loading view…"
+msgstr "Chargement de la vue…"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "No password set!"
+msgstr "Aucun mot de passe défini !"
+
+msgid "Reveal/hide password"
+msgstr "Afficher/masquer le mot de passe"
+
+msgid "Log in"
+msgstr "Se connecter"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Nom d’utilisateur et/ou mot de passe invalide ! Veuillez réessayer."
+
+msgid "Device unreachable!"
+msgstr "Appareil injoignable !"
+
+msgid "Connection attempt failed"
+msgstr "La tentative de connexion a échoué"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Aucun mot de passe n’est encore défini : continuez, puis définissez-en un dans Système › Administration."
+
+msgid "Use the password of the router's root account."
+msgstr "Utilisez le mot de passe du compte root du routeur."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Vous resterez connecté jusqu’à votre déconnexion."
+
+msgid "Docked"
+msgstr "Ancrée"
+
+msgid "Floating"
+msgstr "Flottante"
+
+msgid "Inset"
+msgstr "En retrait"
+
+msgid "Pills"
+msgstr "Pastilles"
+
+msgid "Bar"
+msgstr "Barre"

@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Her gün saat %s’de denetler"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Her ayın %d. günü saat %s’de denetler"
+
+msgid "Checks every %s at %s"
+msgstr "Her hafta denetler: %s, saat %s"
+
+msgid "Looking up the latest release…"
+msgstr "En son sürüm aranıyor…"
+
+msgid "Downloading the package…"
+msgstr "Paket indiriliyor…"
+
+msgid "Installing…"
+msgstr "Yükleniyor…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "LuCI, Outline’a geçiriliyor…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "LuCI, Bootstrap’e geri alınıyor…"
+
+msgid "Removing the package…"
+msgstr "Paket kaldırılıyor…"
+
+msgid "Deleting leftover files…"
+msgstr "Artık dosyalar siliniyor…"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Another operation is still running."
+msgstr "Başka bir işlem hâlâ çalışıyor."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Bu yönlendiricide ne opkg ne de apk bulundu."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Sürüm bulunamadı. Yönlendiricinin internet bağlantısını denetleyip yeniden deneyin."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "En son sürümde bu yönlendiricinin paket yöneticisi için paket yok."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "Sürüm beklenmeyen bir indirme adresine işaret ediyor; hiçbir şey yüklenmedi."
+
+msgid "The package could not be downloaded."
+msgstr "Paket indirilemedi."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "İndirilen paket sağlama toplamıyla eşleşmedi; hiçbir şey yüklenmedi."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Paket yöneticisi paketi yükleyemedi. Aşağıdaki günlüğe bakın."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Paket yöneticisi paketi kaldıramadı. Aşağıdaki günlüğe bakın."
+
+msgid "The operation could not be started."
+msgstr "İşlem başlatılamadı."
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Updating Outline"
+msgstr "Outline güncelleniyor"
+
+msgid "Uninstalling Outline"
+msgstr "Outline kaldırılıyor"
+
+msgid "Removing Outline completely"
+msgstr "Outline tamamen kaldırılıyor"
+
+msgid "Working…"
+msgstr "Çalışıyor…"
+
+msgid "The operation failed (%s)."
+msgstr "İşlem başarısız oldu (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Güncelleme denetimi başarısız oldu."
+
+msgid "Reload"
+msgstr "Yeniden yükle"
+
+msgid "Continue"
+msgstr "Devam"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "no answer from the router"
+msgstr "yönlendiriciden yanıt yok"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Otomatik güncellemeler değiştirilemedi: %s"
+
+msgid "Checking…"
+msgstr "Denetleniyor…"
+
+msgid "No release found"
+msgstr "Sürüm bulunamadı"
+
+msgid "Update available"
+msgstr "Güncelleme var"
+
+msgid "Up to date"
+msgstr "Güncel"
+
+msgid "Not checked yet"
+msgstr "Henüz denetlenmedi"
+
+msgid "Outline theme"
+msgstr "Outline teması"
+
+msgid "Outline Theme"
+msgstr "Outline Teması"
+
+msgid "installed by hand"
+msgstr "elle yüklendi"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Inactive"
+msgstr "Etkin değil"
+
+msgid "Latest release"
+msgstr "En son sürüm"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Outline’ı LuCI teması olarak kullan"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Sistem › Sistem › Dil ve Stil ile aynı."
+
+msgid "Automatic updates"
+msgstr "Otomatik güncellemeler"
+
+msgid "installs newer releases"
+msgstr "daha yeni sürümleri yükler"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Yeni sürümleri bir takvime göre denetle ve yükle"
+
+msgid "Check"
+msgstr "Denetle"
+
+msgid "Daily"
+msgstr "Günlük"
+
+msgid "Weekly"
+msgstr "Haftalık"
+
+msgid "Monthly"
+msgstr "Aylık"
+
+msgid "Package"
+msgstr "Paket"
+
+msgid "Update to %s"
+msgstr "%s sürümüne güncelle"
+
+msgid "Reinstall"
+msgstr "Yeniden yükle"
+
+msgid "Uninstall"
+msgstr "Kaldır"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Outline teması kaldırılsın mı?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI, Bootstrap’e geri döner ve tema kaldırılır. Görünüm ve marka ayarları korunur; yeniden yüklemek bunları geri getirir."
+
+msgid "Remove Outline completely"
+msgstr "Outline’ı tamamen kaldır"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Temayı kaldırır, /etc/config/outline dosyasını ve yüklenen marka görsellerini siler; LuCI, Bootstrap’e geri döner."
+
+msgid "Remove…"
+msgstr "Kaldır…"
+
+msgid "Remove Outline completely?"
+msgstr "Outline tamamen kaldırılsın mı?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Tema, ayarları ve yüklenen tüm görseller silinir. Bu işlem geri alınamaz."
+
+msgid "Remove everything"
+msgstr "Her şeyi kaldır"
+
+msgid "Package manager: %s"
+msgstr "Paket yöneticisi: %s"
+
+msgid "No package manager found"
+msgstr "Paket yöneticisi bulunamadı"
+
+msgid "Last checked %s"
+msgstr "Son denetim: %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Ayarlar hizmeti yanıt vermedi. Sayfayı yeniden yükleyin; sorun sürerse rpcd’yi yeniden başlatın."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Check for updates"
+msgstr "Güncellemeleri denetle"
+
+msgid "Danger zone"
+msgstr "Tehlikeli bölge"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Görünüm ayarları kaydedilemedi: %s"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Visual style"
+msgstr "Görsel stil"
+
+msgid "Mode"
+msgstr "Mod"
+
+msgid "Navigation"
+msgstr "Gezinme"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Kenar çubuğu veya üstte yüzen haplar"
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "Reset to default"
+msgstr "Varsayılana sıfırla"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline yüklü, ancak LuCI farklı bir tema kullanıyor."
+
+msgid "Use Outline"
+msgstr "Outline’ı kullan"
+
+msgid "Light theme"
+msgstr "Açık tema"
+
+msgid "Dark theme"
+msgstr "Koyu tema"
+
+msgid "Import %s theme"
+msgstr "%s temasını içe aktar"
+
+msgid "Copy %s theme"
+msgstr "%s temasını kopyala"
+
+msgid "%s theme copied"
+msgstr "%s teması kopyalandı"
+
+msgid "Could not copy to the clipboard"
+msgstr "Panoya kopyalanamadı"
+
+msgid "Accent"
+msgstr "Vurgu"
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Foreground"
+msgstr "Ön plan"
+
+msgid "Font"
+msgstr "Yazı tipi"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Installed fonts"
+msgstr "Yüklü yazı tipleri"
+
+msgid "Show installed fonts…"
+msgstr "Yüklü yazı tiplerini göster…"
+
+msgid "Use custom font value…"
+msgstr "Özel yazı tipi değeri kullan…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Tarayıcı, yüklü yazı tiplerinin okunmasına izin vermedi."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Bir CSS font-family listesi. Yazı tipi, LuCI’nin görüntülendiği cihazda yüklü olmalıdır; aksi hâlde Geist kullanılır."
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Başka bir yönlendiriciden (outline-theme-v1:…) veya Codex’ten (codex-theme-v1:…) kopyalanan bir tema dizesini yapıştırın."
+
+msgid "Import theme"
+msgstr "Temayı içe aktar"
+
+msgid "Couldn’t import %s theme"
+msgstr "%s teması içe aktarılamadı"
+
+msgid "%s theme imported"
+msgstr "%s teması içe aktarıldı"
+
+msgid "UI font size"
+msgstr "Arayüz yazı tipi boyutu"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "LuCI arayüzünde kullanılan temel boyutu ayarlayın"
+
+msgid "Content font size"
+msgstr "İçerik yazı tipi boyutu"
+
+msgid "Adjust the base size used for pages"
+msgstr "Sayfalarda kullanılan temel boyutu ayarlayın"
+
+msgid "Code font size"
+msgstr "Kod yazı tipi boyutu"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Kod, günlük ve yapılandırma düzenleyicilerinde kullanılan temel boyutu ayarlayın"
+
+msgid "Reduce motion"
+msgstr "Hareketi azalt"
+
+msgid "Reduce animations or match your system"
+msgstr "Animasyonları azalt veya sistemi izle"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Separate light and dark modes"
+msgstr "Ayrı açık ve koyu modlar"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Her biri için bir tema, renkler ve yazı tipi seçin"
+
+msgid "UI font style"
+msgstr "Arayüz yazı tipi stili"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Content font"
+msgstr "İçerik yazı tipi"
+
+msgid "Same as UI font"
+msgstr "Arayüz yazı tipiyle aynı"
+
+msgid "Code font"
+msgstr "Kod yazı tipi"
+
+msgid "Contrast"
+msgstr "Karşıtlık"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Marka"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Yükleme başarısız oldu (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Yükleme başarısız oldu"
+
+msgid "Generating the icons…"
+msgstr "Simgeler oluşturuluyor…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Marka ayarları kaydedilemedi: %s"
+
+msgid "Earlier"
+msgstr "Önceki"
+
+msgid "Uploading…"
+msgstr "Yükleniyor…"
+
+msgid "Upload"
+msgstr "Yükle"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "SVG, PNG, JPG veya WebP görseli yükleyin"
+
+msgid "Outline (theme default)"
+msgstr "Outline (tema varsayılanı)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Kenar çubuğu ve oturum açma sayfası"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "The theme's icons"
+msgstr "Temanın simgeleri"
+
+msgid "Same as the logo"
+msgstr "Logoyla aynı"
+
+msgid "App icon"
+msgstr "Uygulama simgesi"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Sekme, ana ekran ve uygulama · her boyut tek bir görselden üretilir"
+
+msgid "Brand"
+msgstr "Marka"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "SVG, PNG, JPG veya WebP görseli kullanın."
+
+msgid "Could not upload %s: %s"
+msgstr "%s yüklenemedi: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s boyutu %s; sınır %s."
+
+msgid "Backdrop"
+msgstr "Arka plan görseli"
+
+msgid "Picture"
+msgstr "Görsel"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Tüm pencerenin arkasında, sayfa renginin altında bulanık"
+
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Sabit, sayfada yüzen veya sayfa içeri girintili"
+
+msgid "Navbar"
+msgstr "Gezinme çubuğu"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Yüzen haplar veya üst kenar boyunca bir çubuk"
+
+msgid "Content width"
+msgstr "İçerik genişliği"
+
+msgid "Maximum width of the page content"
+msgstr "Sayfa içeriğinin en büyük genişliği"
+
+msgid "Blur"
+msgstr "Bulanıklık"
+
+msgid "Page colour over it"
+msgstr "Üzerindeki sayfa rengi"
+
+msgid "Fill"
+msgstr "Doldur"
+
+msgid "Fit"
+msgstr "Sığdır"
+
+msgid "Stretch"
+msgstr "Uzat"
+
+msgid "Tile"
+msgstr "Döşe"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Tema, ayarları ve yüklenen görseller; LuCI, Bootstrap’e geri döner"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "%s’e hoş geldiniz"
+
+msgid "Log in to manage %s %s."
+msgstr "%s %s cihazını yönetmek için oturum açın."
+
+msgid "Redirecting"
+msgstr "Yönlendiriliyor"
+
+msgid "Loading view…"
+msgstr "Görünüm yükleniyor…"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "No password set!"
+msgstr "Parola ayarlanmamış!"
+
+msgid "Reveal/hide password"
+msgstr "Parolayı göster/gizle"
+
+msgid "Log in"
+msgstr "Oturum aç"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Geçersiz kullanıcı adı ve/veya parola! Lütfen yeniden deneyin."
+
+msgid "Device unreachable!"
+msgstr "Cihaza ulaşılamıyor!"
+
+msgid "Connection attempt failed"
+msgstr "Bağlantı denemesi başarısız oldu"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Henüz parola ayarlanmamış: devam edin, ardından Sistem › Yönetim altından bir parola ayarlayın."
+
+msgid "Use the password of the router's root account."
+msgstr "Yönlendiricinin root hesabının parolasını kullanın."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Oturumu kapatana kadar açık kalacaksınız."
+
+msgid "Docked"
+msgstr "Sabit"
+
+msgid "Floating"
+msgstr "Yüzen"
+
+msgid "Inset"
+msgstr "Girintili"
+
+msgid "Pills"
+msgstr "Haplar"
+
+msgid "Bar"
+msgstr "Çubuk"

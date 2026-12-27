@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_Hant\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "每天 %s 檢查"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "每月 %d 日 %s 檢查"
+
+msgid "Checks every %s at %s"
+msgstr "每週檢查：%s %s"
+
+msgid "Looking up the latest release…"
+msgstr "正在尋找最新版本…"
+
+msgid "Downloading the package…"
+msgstr "正在下載套件…"
+
+msgid "Installing…"
+msgstr "正在安裝…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "正在將 LuCI 切換到 Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "正在將 LuCI 切換回 Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "正在移除套件…"
+
+msgid "Deleting leftover files…"
+msgstr "正在刪除殘留檔案…"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Another operation is still running."
+msgstr "另一項作業仍在執行。"
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "在此路由器上找不到 opkg 或 apk。"
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "找不到任何版本。請檢查路由器的網際網路連線後再試一次。"
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "最新版本沒有適用於此路由器套件管理員的套件。"
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "該版本指向非預期的下載位址；未安裝任何內容。"
+
+msgid "The package could not be downloaded."
+msgstr "無法下載套件。"
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "下載的套件與其檢查碼不符；未安裝任何內容。"
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "套件管理員無法安裝該套件。請查看下方記錄。"
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "套件管理員無法移除該套件。請查看下方記錄。"
+
+msgid "The operation could not be started."
+msgstr "無法啟動該作業。"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Updating Outline"
+msgstr "正在更新 Outline"
+
+msgid "Uninstalling Outline"
+msgstr "正在解除安裝 Outline"
+
+msgid "Removing Outline completely"
+msgstr "正在完全移除 Outline"
+
+msgid "Working…"
+msgstr "處理中…"
+
+msgid "The operation failed (%s)."
+msgstr "作業失敗（%s）。"
+
+msgid "Checking for updates failed."
+msgstr "檢查更新失敗。"
+
+msgid "Reload"
+msgstr "重新載入"
+
+msgid "Continue"
+msgstr "繼續"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "no answer from the router"
+msgstr "路由器沒有回應"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "無法變更自動更新：%s"
+
+msgid "Checking…"
+msgstr "正在檢查…"
+
+msgid "No release found"
+msgstr "找不到版本"
+
+msgid "Update available"
+msgstr "有可用更新"
+
+msgid "Up to date"
+msgstr "已是最新"
+
+msgid "Not checked yet"
+msgstr "尚未檢查"
+
+msgid "Outline theme"
+msgstr "Outline 主題"
+
+msgid "Outline Theme"
+msgstr "Outline 主題"
+
+msgid "installed by hand"
+msgstr "手動安裝"
+
+msgid "Active"
+msgstr "已啟用"
+
+msgid "Inactive"
+msgstr "未啟用"
+
+msgid "Latest release"
+msgstr "最新版本"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "將 Outline 用作 LuCI 主題"
+
+msgid "Same as System › System › Language and Style."
+msgstr "與 系統 › 系統 › 語言和樣式 相同。"
+
+msgid "Automatic updates"
+msgstr "自動更新"
+
+msgid "installs newer releases"
+msgstr "安裝較新的版本"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "依排程檢查新版本並安裝"
+
+msgid "Check"
+msgstr "檢查"
+
+msgid "Daily"
+msgstr "每天"
+
+msgid "Weekly"
+msgstr "每週"
+
+msgid "Monthly"
+msgstr "每月"
+
+msgid "Package"
+msgstr "套件"
+
+msgid "Update to %s"
+msgstr "更新到 %s"
+
+msgid "Reinstall"
+msgstr "重新安裝"
+
+msgid "Uninstall"
+msgstr "解除安裝"
+
+msgid "Uninstall the Outline theme?"
+msgstr "要解除安裝 Outline 主題嗎？"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI 將切換回 Bootstrap，主題將被移除。其外觀和品牌設定會保留，因此重新安裝後即可還原。"
+
+msgid "Remove Outline completely"
+msgstr "完全移除 Outline"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "解除安裝主題，並刪除 /etc/config/outline 及已上傳的品牌圖片；LuCI 將切換回 Bootstrap。"
+
+msgid "Remove…"
+msgstr "移除…"
+
+msgid "Remove Outline completely?"
+msgstr "要完全移除 Outline 嗎？"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "主題、其設定以及所有已上傳的圖片都將被刪除。此操作無法復原。"
+
+msgid "Remove everything"
+msgstr "全部移除"
+
+msgid "Package manager: %s"
+msgstr "套件管理員：%s"
+
+msgid "No package manager found"
+msgstr "找不到套件管理員"
+
+msgid "Last checked %s"
+msgstr "上次檢查：%s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "設定服務沒有回應。請重新載入頁面；如果問題仍然存在，請重新啟動 rpcd。"
+
+msgid "Theme"
+msgstr "主題"
+
+msgid "Check for updates"
+msgstr "檢查更新"
+
+msgid "Danger zone"
+msgstr "危險區域"
+
+# appearance.js
+
+msgid "Light"
+msgstr "淺色"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "無法儲存外觀設定：%s"
+
+msgid "Appearance"
+msgstr "外觀"
+
+msgid "Visual style"
+msgstr "視覺風格"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Navigation"
+msgstr "導覽"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "側邊欄，或頂部的浮動膠囊"
+
+msgid "Advanced"
+msgstr "進階"
+
+msgid "Reset to default"
+msgstr "還原預設值"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline 已安裝，但 LuCI 正在使用其他主題。"
+
+msgid "Use Outline"
+msgstr "使用 Outline"
+
+msgid "Light theme"
+msgstr "淺色主題"
+
+msgid "Dark theme"
+msgstr "深色主題"
+
+msgid "Import %s theme"
+msgstr "匯入%s主題"
+
+msgid "Copy %s theme"
+msgstr "複製%s主題"
+
+msgid "%s theme copied"
+msgstr "已複製%s主題"
+
+msgid "Could not copy to the clipboard"
+msgstr "無法複製到剪貼簿"
+
+msgid "Accent"
+msgstr "強調色"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Foreground"
+msgstr "前景"
+
+msgid "Font"
+msgstr "字型"
+
+msgid "Custom"
+msgstr "自訂"
+
+msgid "Installed fonts"
+msgstr "已安裝的字型"
+
+msgid "Show installed fonts…"
+msgstr "顯示已安裝的字型…"
+
+msgid "Use custom font value…"
+msgstr "使用自訂字型值…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "瀏覽器不允許讀取已安裝的字型。"
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "CSS font-family 清單。字型必須安裝在檢視 LuCI 的裝置上；否則將使用 Geist。"
+
+msgid "Save"
+msgstr "儲存"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "貼上從其他路由器（outline-theme-v1:…）或 Codex（codex-theme-v1:…）複製的主題字串。"
+
+msgid "Import theme"
+msgstr "匯入主題"
+
+msgid "Couldn’t import %s theme"
+msgstr "無法匯入%s主題"
+
+msgid "%s theme imported"
+msgstr "已匯入%s主題"
+
+msgid "UI font size"
+msgstr "介面字型大小"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "調整 LuCI 介面使用的基礎大小"
+
+msgid "Content font size"
+msgstr "內容字型大小"
+
+msgid "Adjust the base size used for pages"
+msgstr "調整頁面使用的基礎大小"
+
+msgid "Code font size"
+msgstr "程式碼字型大小"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "調整程式碼、記錄和設定編輯器使用的基礎大小"
+
+msgid "Reduce motion"
+msgstr "減少動態效果"
+
+msgid "Reduce animations or match your system"
+msgstr "減少動畫或跟隨系統"
+
+msgid "System"
+msgstr "系統"
+
+msgid "On"
+msgstr "開"
+
+msgid "Off"
+msgstr "關"
+
+msgid "Separate light and dark modes"
+msgstr "分別設定淺色和深色模式"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "為每種模式選擇主題、顏色和字型"
+
+msgid "UI font style"
+msgstr "介面字型樣式"
+
+msgid "Regular"
+msgstr "標準"
+
+msgid "Content font"
+msgstr "內容字型"
+
+msgid "Same as UI font"
+msgstr "與介面字型相同"
+
+msgid "Code font"
+msgstr "程式碼字型"
+
+msgid "Contrast"
+msgstr "對比度"
+
+# branding.js
+
+msgid "Branding"
+msgstr "品牌"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "上傳失敗（HTTP %s）"
+
+msgid "Upload failed"
+msgstr "上傳失敗"
+
+msgid "Generating the icons…"
+msgstr "正在產生圖示…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "無法儲存品牌設定：%s"
+
+msgid "Earlier"
+msgstr "較早"
+
+msgid "Uploading…"
+msgstr "正在上傳…"
+
+msgid "Upload"
+msgstr "上傳"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "上傳 SVG、PNG、JPG 或 WebP 圖片"
+
+msgid "Outline (theme default)"
+msgstr "Outline（主題預設）"
+
+msgid "Logo"
+msgstr "標誌"
+
+msgid "Sidebar and sign-in page"
+msgstr "側邊欄和登入頁面"
+
+msgid "Default"
+msgstr "預設"
+
+msgid "The theme's icons"
+msgstr "主題的圖示"
+
+msgid "Same as the logo"
+msgstr "與標誌相同"
+
+msgid "App icon"
+msgstr "應用程式圖示"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "分頁、主畫面和應用程式 · 所有尺寸均由一張圖片產生"
+
+msgid "Brand"
+msgstr "品牌"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "請使用 SVG、PNG、JPG 或 WebP 圖片。"
+
+msgid "Could not upload %s: %s"
+msgstr "無法上傳 %s：%s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s 大小為 %s；上限為 %s。"
+
+msgid "Backdrop"
+msgstr "背景圖片"
+
+msgid "Picture"
+msgstr "圖片"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "位於整個視窗後方，在頁面顏色下模糊顯示"
+
+msgid "Sidebar"
+msgstr "側邊欄"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "停靠、浮動在頁面上，或頁面內嵌"
+
+msgid "Navbar"
+msgstr "導覽列"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "浮動膠囊，或頂部的一條列"
+
+msgid "Content width"
+msgstr "內容寬度"
+
+msgid "Maximum width of the page content"
+msgstr "頁面內容的最大寬度"
+
+msgid "Blur"
+msgstr "模糊"
+
+msgid "Page colour over it"
+msgstr "疊加在其上的頁面顏色"
+
+msgid "Fill"
+msgstr "填滿"
+
+msgid "Fit"
+msgstr "符合"
+
+msgid "Stretch"
+msgstr "延展"
+
+msgid "Tile"
+msgstr "並排"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "主題、其設定和已上傳的圖片；LuCI 將回到 Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "歡迎使用 %s"
+
+msgid "Log in to manage %s %s."
+msgstr "登入以管理 %s %s。"
+
+msgid "Redirecting"
+msgstr "正在重新導向"
+
+msgid "Loading view…"
+msgstr "正在載入檢視…"
+
+msgid "Password"
+msgstr "密碼"
+
+msgid "No password set!"
+msgstr "尚未設定密碼！"
+
+msgid "Reveal/hide password"
+msgstr "顯示/隱藏密碼"
+
+msgid "Log in"
+msgstr "登入"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "使用者名稱和/或密碼無效！請再試一次。"
+
+msgid "Device unreachable!"
+msgstr "無法連線到裝置！"
+
+msgid "Connection attempt failed"
+msgstr "連線嘗試失敗"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "尚未設定密碼：請繼續，然後在 系統 › 管理權 中設定。"
+
+msgid "Use the password of the router's root account."
+msgstr "請使用路由器 root 帳號的密碼。"
+
+msgid "You'll stay signed in until you log out."
+msgstr "在您登出之前，將保持登入狀態。"
+
+msgid "Docked"
+msgstr "停靠"
+
+msgid "Floating"
+msgstr "浮動"
+
+msgid "Inset"
+msgstr "內嵌"
+
+msgid "Pills"
+msgstr "膠囊"
+
+msgid "Bar"
+msgstr "列"

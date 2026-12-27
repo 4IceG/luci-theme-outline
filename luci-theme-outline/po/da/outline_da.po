@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: da\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Tjekker hver dag kl. %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Tjekker dag %d i hver måned kl. %s"
+
+msgid "Checks every %s at %s"
+msgstr "Tjekker hver uge: %s kl. %s"
+
+msgid "Looking up the latest release…"
+msgstr "Finder den seneste udgave…"
+
+msgid "Downloading the package…"
+msgstr "Henter pakken…"
+
+msgid "Installing…"
+msgstr "Installerer…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "Skifter LuCI til Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "Skifter LuCI tilbage til Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Fjerner pakken…"
+
+msgid "Deleting leftover files…"
+msgstr "Sletter resterende filer…"
+
+msgid "Done"
+msgstr "Færdig"
+
+msgid "Another operation is still running."
+msgstr "En anden handling kører stadig."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Hverken opkg eller apk blev fundet på denne router."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Ingen udgave blev fundet. Tjek routerens internetforbindelse, og prøv igen."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "Den seneste udgave har ingen pakke til denne routers pakkehåndtering."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "Udgaven peger på en uventet downloadadresse; intet blev installeret."
+
+msgid "The package could not be downloaded."
+msgstr "Pakken kunne ikke hentes."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Den hentede pakke matchede ikke sin kontrolsum; intet blev installeret."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Pakkehåndteringen kunne ikke installere pakken. Se loggen nedenfor."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Pakkehåndteringen kunne ikke fjerne pakken. Se loggen nedenfor."
+
+msgid "The operation could not be started."
+msgstr "Handlingen kunne ikke startes."
+
+msgid "Close"
+msgstr "Luk"
+
+msgid "Updating Outline"
+msgstr "Opdaterer Outline"
+
+msgid "Uninstalling Outline"
+msgstr "Afinstallerer Outline"
+
+msgid "Removing Outline completely"
+msgstr "Fjerner Outline helt"
+
+msgid "Working…"
+msgstr "Arbejder…"
+
+msgid "The operation failed (%s)."
+msgstr "Handlingen mislykkedes (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Kontrol af opdateringer mislykkedes."
+
+msgid "Reload"
+msgstr "Genindlæs"
+
+msgid "Continue"
+msgstr "Fortsæt"
+
+msgid "Cancel"
+msgstr "Annuller"
+
+msgid "no answer from the router"
+msgstr "intet svar fra routeren"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Automatiske opdateringer kunne ikke ændres: %s"
+
+msgid "Checking…"
+msgstr "Tjekker…"
+
+msgid "No release found"
+msgstr "Ingen udgave fundet"
+
+msgid "Update available"
+msgstr "Opdatering tilgængelig"
+
+msgid "Up to date"
+msgstr "Opdateret"
+
+msgid "Not checked yet"
+msgstr "Endnu ikke tjekket"
+
+msgid "Outline theme"
+msgstr "Outline-tema"
+
+msgid "Outline Theme"
+msgstr "Outline-tema"
+
+msgid "installed by hand"
+msgstr "installeret manuelt"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Inactive"
+msgstr "Inaktiv"
+
+msgid "Latest release"
+msgstr "Seneste udgave"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Brug Outline som LuCI-tema"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Samme som System › System › Sprog og stil."
+
+msgid "Automatic updates"
+msgstr "Automatiske opdateringer"
+
+msgid "installs newer releases"
+msgstr "installerer nyere udgaver"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Tjek efter nye udgaver efter en tidsplan, og installér dem"
+
+msgid "Check"
+msgstr "Tjek"
+
+msgid "Daily"
+msgstr "Dagligt"
+
+msgid "Weekly"
+msgstr "Ugentligt"
+
+msgid "Monthly"
+msgstr "Månedligt"
+
+msgid "Package"
+msgstr "Pakke"
+
+msgid "Update to %s"
+msgstr "Opdater til %s"
+
+msgid "Reinstall"
+msgstr "Geninstaller"
+
+msgid "Uninstall"
+msgstr "Afinstaller"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Afinstallere Outline-temaet?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI skifter tilbage til Bootstrap, og temaet fjernes. Indstillingerne for udseende og branding bevares, så en ny installation gendanner dem."
+
+msgid "Remove Outline completely"
+msgstr "Fjern Outline helt"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Afinstallerer temaet og sletter /etc/config/outline og de uploadede brandingbilleder; LuCI skifter tilbage til Bootstrap."
+
+msgid "Remove…"
+msgstr "Fjern…"
+
+msgid "Remove Outline completely?"
+msgstr "Fjerne Outline helt?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Temaet, dets indstillinger og alle uploadede billeder slettes. Dette kan ikke fortrydes."
+
+msgid "Remove everything"
+msgstr "Fjern alt"
+
+msgid "Package manager: %s"
+msgstr "Pakkehåndtering: %s"
+
+msgid "No package manager found"
+msgstr "Ingen pakkehåndtering fundet"
+
+msgid "Last checked %s"
+msgstr "Sidst tjekket %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Indstillingstjenesten svarede ikke. Genindlæs siden; hvis problemet fortsætter, genstart rpcd."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Check for updates"
+msgstr "Søg efter opdateringer"
+
+msgid "Danger zone"
+msgstr "Farezone"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Lys"
+
+msgid "Dark"
+msgstr "Mørk"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Kunne ikke gemme udseendeindstillingerne: %s"
+
+msgid "Appearance"
+msgstr "Udseende"
+
+msgid "Visual style"
+msgstr "Visuel stil"
+
+msgid "Mode"
+msgstr "Tilstand"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Sidepanel eller flydende piller øverst"
+
+msgid "Advanced"
+msgstr "Avanceret"
+
+msgid "Reset to default"
+msgstr "Nulstil til standard"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline er installeret, men LuCI bruger et andet tema."
+
+msgid "Use Outline"
+msgstr "Brug Outline"
+
+msgid "Light theme"
+msgstr "Lyst tema"
+
+msgid "Dark theme"
+msgstr "Mørkt tema"
+
+msgid "Import %s theme"
+msgstr "Importer %s-tema"
+
+msgid "Copy %s theme"
+msgstr "Kopier %s-tema"
+
+msgid "%s theme copied"
+msgstr "%s-tema kopieret"
+
+msgid "Could not copy to the clipboard"
+msgstr "Kunne ikke kopiere til udklipsholderen"
+
+msgid "Accent"
+msgstr "Accent"
+
+msgid "Background"
+msgstr "Baggrund"
+
+msgid "Foreground"
+msgstr "Forgrund"
+
+msgid "Font"
+msgstr "Skrifttype"
+
+msgid "Custom"
+msgstr "Brugerdefineret"
+
+msgid "Installed fonts"
+msgstr "Installerede skrifttyper"
+
+msgid "Show installed fonts…"
+msgstr "Vis installerede skrifttyper…"
+
+msgid "Use custom font value…"
+msgstr "Brug brugerdefineret skrifttypeværdi…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Browseren tillod ikke læsning af installerede skrifttyper."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "En CSS font-family-liste. Skrifttypen skal være installeret på den enhed, der viser LuCI; ellers bruges Geist."
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Indsæt en temastreng kopieret fra en anden router (outline-theme-v1:…) eller fra Codex (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Importer tema"
+
+msgid "Couldn’t import %s theme"
+msgstr "Kunne ikke importere %s-tema"
+
+msgid "%s theme imported"
+msgstr "%s-tema importeret"
+
+msgid "UI font size"
+msgstr "Skriftstørrelse i brugerfladen"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Juster basisstørrelsen, der bruges i LuCI-brugerfladen"
+
+msgid "Content font size"
+msgstr "Skriftstørrelse for indhold"
+
+msgid "Adjust the base size used for pages"
+msgstr "Juster basisstørrelsen, der bruges på sider"
+
+msgid "Code font size"
+msgstr "Skriftstørrelse for kode"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Juster basisstørrelsen, der bruges til kode, logge og konfigurationseditorer"
+
+msgid "Reduce motion"
+msgstr "Reducer bevægelse"
+
+msgid "Reduce animations or match your system"
+msgstr "Reducer animationer, eller følg dit system"
+
+msgid "System"
+msgstr "System"
+
+msgid "On"
+msgstr "Til"
+
+msgid "Off"
+msgstr "Fra"
+
+msgid "Separate light and dark modes"
+msgstr "Separate lyse og mørke tilstande"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Vælg tema, farver og skrifttype for hver"
+
+msgid "UI font style"
+msgstr "Skrifttypestil i brugerfladen"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Content font"
+msgstr "Skrifttype til indhold"
+
+msgid "Same as UI font"
+msgstr "Samme som brugerfladens skrifttype"
+
+msgid "Code font"
+msgstr "Skrifttype til kode"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Branding"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Upload mislykkedes (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Upload mislykkedes"
+
+msgid "Generating the icons…"
+msgstr "Genererer ikonerne…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Kunne ikke gemme brandingindstillingerne: %s"
+
+msgid "Earlier"
+msgstr "Tidligere"
+
+msgid "Uploading…"
+msgstr "Uploader…"
+
+msgid "Upload"
+msgstr "Upload"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Upload et SVG-, PNG-, JPG- eller WebP-billede"
+
+msgid "Outline (theme default)"
+msgstr "Outline (temastandard)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Sidepanel og loginside"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "The theme's icons"
+msgstr "Temaets ikoner"
+
+msgid "Same as the logo"
+msgstr "Samme som logoet"
+
+msgid "App icon"
+msgstr "App-ikon"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Fane, startskærm og app · alle størrelser laves ud fra ét billede"
+
+msgid "Brand"
+msgstr "Brand"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Brug et SVG-, PNG-, JPG- eller WebP-billede."
+
+msgid "Could not upload %s: %s"
+msgstr "Kunne ikke uploade %s: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s er %s; grænsen er %s."
+
+msgid "Backdrop"
+msgstr "Baggrundsbillede"
+
+msgid "Picture"
+msgstr "Billede"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Bag hele vinduet, sløret under sidens farve"
+
+msgid "Sidebar"
+msgstr "Sidepanel"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Forankret, flydende på siden eller med siden indrammet"
+
+msgid "Navbar"
+msgstr "Navigationslinje"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Flydende piller eller en linje langs toppen"
+
+msgid "Content width"
+msgstr "Indholdsbredde"
+
+msgid "Maximum width of the page content"
+msgstr "Maksimal bredde på sidens indhold"
+
+msgid "Blur"
+msgstr "Sløring"
+
+msgid "Page colour over it"
+msgstr "Sidens farve ovenpå"
+
+msgid "Fill"
+msgstr "Udfyld"
+
+msgid "Fit"
+msgstr "Tilpas"
+
+msgid "Stretch"
+msgstr "Stræk"
+
+msgid "Tile"
+msgstr "Fliser"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Temaet, dets indstillinger og uploadede billeder; LuCI går tilbage til Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Velkommen til %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Log ind for at administrere %s %s."
+
+msgid "Redirecting"
+msgstr "Omdirigerer"
+
+msgid "Loading view…"
+msgstr "Indlæser visning…"
+
+msgid "Password"
+msgstr "Adgangskode"
+
+msgid "No password set!"
+msgstr "Ingen adgangskode angivet!"
+
+msgid "Reveal/hide password"
+msgstr "Vis/skjul adgangskode"
+
+msgid "Log in"
+msgstr "Log ind"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Ugyldigt brugernavn og/eller ugyldig adgangskode! Prøv igen."
+
+msgid "Device unreachable!"
+msgstr "Enheden kan ikke nås!"
+
+msgid "Connection attempt failed"
+msgstr "Forbindelsesforsøget mislykkedes"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Der er endnu ikke angivet en adgangskode: fortsæt, og angiv en under System › Administration."
+
+msgid "Use the password of the router's root account."
+msgstr "Brug adgangskoden til routerens root-konto."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Du forbliver logget ind, indtil du logger ud."
+
+msgid "Docked"
+msgstr "Forankret"
+
+msgid "Floating"
+msgstr "Flydende"
+
+msgid "Inset"
+msgstr "Indfældet"
+
+msgid "Pills"
+msgstr "Piller"
+
+msgid "Bar"
+msgstr "Linje"

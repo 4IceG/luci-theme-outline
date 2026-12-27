@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Controleert elke dag om %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Controleert op dag %d van elke maand om %s"
+
+msgid "Checks every %s at %s"
+msgstr "Controleert elke week: %s om %s"
+
+msgid "Looking up the latest release…"
+msgstr "Nieuwste release zoeken…"
+
+msgid "Downloading the package…"
+msgstr "Pakket downloaden…"
+
+msgid "Installing…"
+msgstr "Installeren…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "LuCI overschakelen naar Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "LuCI terugzetten naar Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Pakket verwijderen…"
+
+msgid "Deleting leftover files…"
+msgstr "Overgebleven bestanden verwijderen…"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Another operation is still running."
+msgstr "Er is nog een andere bewerking bezig."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Op deze router is noch opkg noch apk gevonden."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Er is geen release gevonden. Controleer de internetverbinding van de router en probeer het opnieuw."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "De nieuwste release heeft geen pakket voor de pakketbeheerder van deze router."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "De release verwijst naar een onverwacht downloadadres; er is niets geïnstalleerd."
+
+msgid "The package could not be downloaded."
+msgstr "Het pakket kon niet worden gedownload."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Het gedownloade pakket kwam niet overeen met de controlesom; er is niets geïnstalleerd."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "De pakketbeheerder kon het pakket niet installeren. Zie het logboek hieronder."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "De pakketbeheerder kon het pakket niet verwijderen. Zie het logboek hieronder."
+
+msgid "The operation could not be started."
+msgstr "De bewerking kon niet worden gestart."
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Updating Outline"
+msgstr "Outline bijwerken"
+
+msgid "Uninstalling Outline"
+msgstr "Outline verwijderen"
+
+msgid "Removing Outline completely"
+msgstr "Outline volledig verwijderen"
+
+msgid "Working…"
+msgstr "Bezig…"
+
+msgid "The operation failed (%s)."
+msgstr "De bewerking is mislukt (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Controleren op updates is mislukt."
+
+msgid "Reload"
+msgstr "Herladen"
+
+msgid "Continue"
+msgstr "Doorgaan"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "no answer from the router"
+msgstr "geen antwoord van de router"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Automatische updates konden niet worden gewijzigd: %s"
+
+msgid "Checking…"
+msgstr "Controleren…"
+
+msgid "No release found"
+msgstr "Geen release gevonden"
+
+msgid "Update available"
+msgstr "Update beschikbaar"
+
+msgid "Up to date"
+msgstr "Up-to-date"
+
+msgid "Not checked yet"
+msgstr "Nog niet gecontroleerd"
+
+msgid "Outline theme"
+msgstr "Outline-thema"
+
+msgid "Outline Theme"
+msgstr "Outline-thema"
+
+msgid "installed by hand"
+msgstr "handmatig geïnstalleerd"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Inactive"
+msgstr "Inactief"
+
+msgid "Latest release"
+msgstr "Nieuwste release"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Outline gebruiken als LuCI-thema"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Hetzelfde als Systeem › Systeem › Taal en stijl."
+
+msgid "Automatic updates"
+msgstr "Automatische updates"
+
+msgid "installs newer releases"
+msgstr "installeert nieuwere releases"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Volgens een schema op nieuwe releases controleren en deze installeren"
+
+msgid "Check"
+msgstr "Controleren"
+
+msgid "Daily"
+msgstr "Dagelijks"
+
+msgid "Weekly"
+msgstr "Wekelijks"
+
+msgid "Monthly"
+msgstr "Maandelijks"
+
+msgid "Package"
+msgstr "Pakket"
+
+msgid "Update to %s"
+msgstr "Bijwerken naar %s"
+
+msgid "Reinstall"
+msgstr "Opnieuw installeren"
+
+msgid "Uninstall"
+msgstr "Verwijderen"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Het Outline-thema verwijderen?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI schakelt terug naar Bootstrap en het thema wordt verwijderd. De instellingen voor uiterlijk en branding blijven behouden, dus opnieuw installeren herstelt ze."
+
+msgid "Remove Outline completely"
+msgstr "Outline volledig verwijderen"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Verwijdert het thema en wist /etc/config/outline en de geüploade merkafbeeldingen; LuCI schakelt terug naar Bootstrap."
+
+msgid "Remove…"
+msgstr "Verwijderen…"
+
+msgid "Remove Outline completely?"
+msgstr "Outline volledig verwijderen?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Het thema, de instellingen en alle geüploade afbeeldingen worden gewist. Dit kan niet ongedaan worden gemaakt."
+
+msgid "Remove everything"
+msgstr "Alles verwijderen"
+
+msgid "Package manager: %s"
+msgstr "Pakketbeheerder: %s"
+
+msgid "No package manager found"
+msgstr "Geen pakketbeheerder gevonden"
+
+msgid "Last checked %s"
+msgstr "Laatst gecontroleerd: %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "De instellingenservice reageerde niet. Herlaad de pagina; als het probleem aanhoudt, start rpcd opnieuw."
+
+msgid "Theme"
+msgstr "Thema"
+
+msgid "Check for updates"
+msgstr "Op updates controleren"
+
+msgid "Danger zone"
+msgstr "Gevarenzone"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Licht"
+
+msgid "Dark"
+msgstr "Donker"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "De weergave-instellingen konden niet worden opgeslagen: %s"
+
+msgid "Appearance"
+msgstr "Weergave"
+
+msgid "Visual style"
+msgstr "Visuele stijl"
+
+msgid "Mode"
+msgstr "Modus"
+
+msgid "Navigation"
+msgstr "Navigatie"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Zijbalk of zwevende pillen bovenaan"
+
+msgid "Advanced"
+msgstr "Geavanceerd"
+
+msgid "Reset to default"
+msgstr "Standaardwaarden herstellen"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline is geïnstalleerd, maar LuCI gebruikt een ander thema."
+
+msgid "Use Outline"
+msgstr "Outline gebruiken"
+
+msgid "Light theme"
+msgstr "Licht thema"
+
+msgid "Dark theme"
+msgstr "Donker thema"
+
+msgid "Import %s theme"
+msgstr "%s-thema importeren"
+
+msgid "Copy %s theme"
+msgstr "%s-thema kopiëren"
+
+msgid "%s theme copied"
+msgstr "%s-thema gekopieerd"
+
+msgid "Could not copy to the clipboard"
+msgstr "Kopiëren naar het klembord is mislukt"
+
+msgid "Accent"
+msgstr "Accent"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Foreground"
+msgstr "Voorgrond"
+
+msgid "Font"
+msgstr "Lettertype"
+
+msgid "Custom"
+msgstr "Aangepast"
+
+msgid "Installed fonts"
+msgstr "Geïnstalleerde lettertypen"
+
+msgid "Show installed fonts…"
+msgstr "Geïnstalleerde lettertypen tonen…"
+
+msgid "Use custom font value…"
+msgstr "Aangepaste lettertypewaarde gebruiken…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "De browser stond het lezen van geïnstalleerde lettertypen niet toe."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Een CSS font-family-lijst. Het lettertype moet zijn geïnstalleerd op het apparaat waarop LuCI wordt bekeken; anders wordt Geist gebruikt."
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Plak een themastring die is gekopieerd van een andere router (outline-theme-v1:…) of van Codex (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Thema importeren"
+
+msgid "Couldn’t import %s theme"
+msgstr "Het %s-thema kon niet worden geïmporteerd"
+
+msgid "%s theme imported"
+msgstr "%s-thema geïmporteerd"
+
+msgid "UI font size"
+msgstr "Lettergrootte van de interface"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Pas de basisgrootte aan die voor de LuCI-interface wordt gebruikt"
+
+msgid "Content font size"
+msgstr "Lettergrootte van de inhoud"
+
+msgid "Adjust the base size used for pages"
+msgstr "Pas de basisgrootte aan die voor pagina’s wordt gebruikt"
+
+msgid "Code font size"
+msgstr "Lettergrootte van code"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Pas de basisgrootte aan die voor code, logboeken en configuratie-editors wordt gebruikt"
+
+msgid "Reduce motion"
+msgstr "Beweging verminderen"
+
+msgid "Reduce animations or match your system"
+msgstr "Animaties verminderen of het systeem volgen"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Separate light and dark modes"
+msgstr "Aparte lichte en donkere modi"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Kies voor elk een thema, kleuren en lettertype"
+
+msgid "UI font style"
+msgstr "Lettertypestijl van de interface"
+
+msgid "Regular"
+msgstr "Normaal"
+
+msgid "Content font"
+msgstr "Lettertype van de inhoud"
+
+msgid "Same as UI font"
+msgstr "Hetzelfde als het lettertype van de interface"
+
+msgid "Code font"
+msgstr "Lettertype van code"
+
+msgid "Contrast"
+msgstr "Contrast"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Branding"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Uploaden mislukt (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Uploaden mislukt"
+
+msgid "Generating the icons…"
+msgstr "Pictogrammen genereren…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "De brandinginstellingen konden niet worden opgeslagen: %s"
+
+msgid "Earlier"
+msgstr "Eerder"
+
+msgid "Uploading…"
+msgstr "Uploaden…"
+
+msgid "Upload"
+msgstr "Uploaden"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Upload een SVG-, PNG-, JPG- of WebP-afbeelding"
+
+msgid "Outline (theme default)"
+msgstr "Outline (themastandaard)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Zijbalk en inlogpagina"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "The theme's icons"
+msgstr "De pictogrammen van het thema"
+
+msgid "Same as the logo"
+msgstr "Hetzelfde als het logo"
+
+msgid "App icon"
+msgstr "App-pictogram"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Tabblad, beginscherm en app · elke grootte wordt uit één afbeelding gemaakt"
+
+msgid "Brand"
+msgstr "Merk"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Gebruik een SVG-, PNG-, JPG- of WebP-afbeelding."
+
+msgid "Could not upload %s: %s"
+msgstr "%s kon niet worden geüpload: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s is %s; de limiet is %s."
+
+msgid "Backdrop"
+msgstr "Achtergrondafbeelding"
+
+msgid "Picture"
+msgstr "Afbeelding"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Achter het hele venster, vervaagd onder de paginakleur"
+
+msgid "Sidebar"
+msgstr "Zijbalk"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Vastgezet, zwevend op de pagina of met de pagina ingesprongen"
+
+msgid "Navbar"
+msgstr "Navigatiebalk"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Zwevende pillen of een balk langs de bovenkant"
+
+msgid "Content width"
+msgstr "Inhoudsbreedte"
+
+msgid "Maximum width of the page content"
+msgstr "Maximale breedte van de pagina-inhoud"
+
+msgid "Blur"
+msgstr "Vervaging"
+
+msgid "Page colour over it"
+msgstr "Paginakleur erboven"
+
+msgid "Fill"
+msgstr "Vullen"
+
+msgid "Fit"
+msgstr "Passend maken"
+
+msgid "Stretch"
+msgstr "Uitrekken"
+
+msgid "Tile"
+msgstr "Tegelen"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Het thema, de instellingen en geüploade afbeeldingen; LuCI gaat terug naar Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Welkom bij %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Log in om %s %s te beheren."
+
+msgid "Redirecting"
+msgstr "Doorsturen"
+
+msgid "Loading view…"
+msgstr "Weergave laden…"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "No password set!"
+msgstr "Geen wachtwoord ingesteld!"
+
+msgid "Reveal/hide password"
+msgstr "Wachtwoord tonen/verbergen"
+
+msgid "Log in"
+msgstr "Inloggen"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Ongeldige gebruikersnaam en/of ongeldig wachtwoord! Probeer het opnieuw."
+
+msgid "Device unreachable!"
+msgstr "Apparaat onbereikbaar!"
+
+msgid "Connection attempt failed"
+msgstr "Verbindingspoging mislukt"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Er is nog geen wachtwoord ingesteld: ga door en stel er daarna een in onder Systeem › Beheer."
+
+msgid "Use the password of the router's root account."
+msgstr "Gebruik het wachtwoord van het root-account van de router."
+
+msgid "You'll stay signed in until you log out."
+msgstr "U blijft aangemeld totdat u zich afmeldt."
+
+msgid "Docked"
+msgstr "Vastgezet"
+
+msgid "Floating"
+msgstr "Zwevend"
+
+msgid "Inset"
+msgstr "Ingesprongen"
+
+msgid "Pills"
+msgstr "Pillen"
+
+msgid "Bar"
+msgstr "Balk"

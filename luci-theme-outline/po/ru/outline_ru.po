@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Проверяет каждый день в %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Проверяет %d-го числа каждого месяца в %s"
+
+msgid "Checks every %s at %s"
+msgstr "Проверяет каждую неделю: %s в %s"
+
+msgid "Looking up the latest release…"
+msgstr "Поиск последнего выпуска…"
+
+msgid "Downloading the package…"
+msgstr "Загрузка пакета…"
+
+msgid "Installing…"
+msgstr "Установка…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "Переключение LuCI на Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "Возврат LuCI на Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Удаление пакета…"
+
+msgid "Deleting leftover files…"
+msgstr "Удаление оставшихся файлов…"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Another operation is still running."
+msgstr "Другая операция ещё выполняется."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "На этом маршрутизаторе не найдены ни opkg, ни apk."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Выпуск не найден. Проверьте подключение маршрутизатора к интернету и повторите попытку."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "В последнем выпуске нет пакета для менеджера пакетов этого маршрутизатора."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "Выпуск указывает на непредвиденный адрес загрузки; ничего не установлено."
+
+msgid "The package could not be downloaded."
+msgstr "Не удалось загрузить пакет."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Загруженный пакет не соответствует контрольной сумме; ничего не установлено."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Менеджер пакетов не смог установить пакет. См. журнал ниже."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Менеджер пакетов не смог удалить пакет. См. журнал ниже."
+
+msgid "The operation could not be started."
+msgstr "Не удалось запустить операцию."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Updating Outline"
+msgstr "Обновление Outline"
+
+msgid "Uninstalling Outline"
+msgstr "Удаление Outline"
+
+msgid "Removing Outline completely"
+msgstr "Полное удаление Outline"
+
+msgid "Working…"
+msgstr "Выполняется…"
+
+msgid "The operation failed (%s)."
+msgstr "Операция не удалась (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Не удалось проверить обновления."
+
+msgid "Reload"
+msgstr "Обновить"
+
+msgid "Continue"
+msgstr "Продолжить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "no answer from the router"
+msgstr "нет ответа от маршрутизатора"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Не удалось изменить автоматические обновления: %s"
+
+msgid "Checking…"
+msgstr "Проверка…"
+
+msgid "No release found"
+msgstr "Выпуск не найден"
+
+msgid "Update available"
+msgstr "Доступно обновление"
+
+msgid "Up to date"
+msgstr "Установлена последняя версия"
+
+msgid "Not checked yet"
+msgstr "Ещё не проверялось"
+
+msgid "Outline theme"
+msgstr "Тема Outline"
+
+msgid "Outline Theme"
+msgstr "Тема Outline"
+
+msgid "installed by hand"
+msgstr "установлена вручную"
+
+msgid "Active"
+msgstr "Активна"
+
+msgid "Inactive"
+msgstr "Неактивна"
+
+msgid "Latest release"
+msgstr "Последний выпуск"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Использовать Outline в качестве темы LuCI"
+
+msgid "Same as System › System › Language and Style."
+msgstr "То же, что Система › Система › Язык и стиль."
+
+msgid "Automatic updates"
+msgstr "Автоматические обновления"
+
+msgid "installs newer releases"
+msgstr "устанавливает более новые выпуски"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Проверять новые выпуски по расписанию и устанавливать их"
+
+msgid "Check"
+msgstr "Проверять"
+
+msgid "Daily"
+msgstr "Ежедневно"
+
+msgid "Weekly"
+msgstr "Еженедельно"
+
+msgid "Monthly"
+msgstr "Ежемесячно"
+
+msgid "Package"
+msgstr "Пакет"
+
+msgid "Update to %s"
+msgstr "Обновить до %s"
+
+msgid "Reinstall"
+msgstr "Переустановить"
+
+msgid "Uninstall"
+msgstr "Удалить"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Удалить тему Outline?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI вернётся на Bootstrap, а тема будет удалена. Настройки внешнего вида и брендинга сохраняются, поэтому повторная установка восстановит их."
+
+msgid "Remove Outline completely"
+msgstr "Полностью удалить Outline"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Удаляет тему, а также /etc/config/outline и загруженные изображения бренда; LuCI возвращается на Bootstrap."
+
+msgid "Remove…"
+msgstr "Удалить…"
+
+msgid "Remove Outline completely?"
+msgstr "Полностью удалить Outline?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Тема, её настройки и все загруженные изображения будут удалены. Это действие нельзя отменить."
+
+msgid "Remove everything"
+msgstr "Удалить всё"
+
+msgid "Package manager: %s"
+msgstr "Менеджер пакетов: %s"
+
+msgid "No package manager found"
+msgstr "Менеджер пакетов не найден"
+
+msgid "Last checked %s"
+msgstr "Последняя проверка: %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Служба настроек не ответила. Обновите страницу; если проблема сохранится, перезапустите rpcd."
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Check for updates"
+msgstr "Проверить обновления"
+
+msgid "Danger zone"
+msgstr "Опасная зона"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Не удалось сохранить настройки внешнего вида: %s"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Visual style"
+msgstr "Визуальный стиль"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Боковая панель или плавающие «таблетки» сверху"
+
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgid "Reset to default"
+msgstr "Сбросить по умолчанию"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline установлена, но LuCI использует другую тему."
+
+msgid "Use Outline"
+msgstr "Использовать Outline"
+
+msgid "Light theme"
+msgstr "Светлая тема"
+
+msgid "Dark theme"
+msgstr "Тёмная тема"
+
+msgid "Import %s theme"
+msgstr "Импортировать тему %s"
+
+msgid "Copy %s theme"
+msgstr "Копировать тему %s"
+
+msgid "%s theme copied"
+msgstr "Тема %s скопирована"
+
+msgid "Could not copy to the clipboard"
+msgstr "Не удалось скопировать в буфер обмена"
+
+msgid "Accent"
+msgstr "Акцент"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Foreground"
+msgstr "Передний план"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Custom"
+msgstr "Свой"
+
+msgid "Installed fonts"
+msgstr "Установленные шрифты"
+
+msgid "Show installed fonts…"
+msgstr "Показать установленные шрифты…"
+
+msgid "Use custom font value…"
+msgstr "Использовать своё значение шрифта…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Браузер не разрешил чтение установленных шрифтов."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Список CSS font-family. Шрифт должен быть установлен на устройстве, на котором открыт LuCI; иначе используется Geist."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Вставьте строку темы, скопированную с другого маршрутизатора (outline-theme-v1:…) или из Codex (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Импортировать тему"
+
+msgid "Couldn’t import %s theme"
+msgstr "Не удалось импортировать тему %s"
+
+msgid "%s theme imported"
+msgstr "Тема %s импортирована"
+
+msgid "UI font size"
+msgstr "Размер шрифта интерфейса"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Настройте базовый размер, используемый в интерфейсе LuCI"
+
+msgid "Content font size"
+msgstr "Размер шрифта содержимого"
+
+msgid "Adjust the base size used for pages"
+msgstr "Настройте базовый размер, используемый на страницах"
+
+msgid "Code font size"
+msgstr "Размер шрифта кода"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Настройте базовый размер, используемый для кода, журналов и редакторов конфигурации"
+
+msgid "Reduce motion"
+msgstr "Уменьшить анимацию"
+
+msgid "Reduce animations or match your system"
+msgstr "Уменьшить анимацию или следовать настройкам системы"
+
+msgid "System"
+msgstr "Система"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Separate light and dark modes"
+msgstr "Отдельные светлый и тёмный режимы"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Выберите тему, цвета и шрифт для каждого"
+
+msgid "UI font style"
+msgstr "Начертание шрифта интерфейса"
+
+msgid "Regular"
+msgstr "Обычное"
+
+msgid "Content font"
+msgstr "Шрифт содержимого"
+
+msgid "Same as UI font"
+msgstr "Как шрифт интерфейса"
+
+msgid "Code font"
+msgstr "Шрифт кода"
+
+msgid "Contrast"
+msgstr "Контрастность"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Брендинг"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Не удалось загрузить (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Не удалось загрузить"
+
+msgid "Generating the icons…"
+msgstr "Создание значков…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Не удалось сохранить настройки брендинга: %s"
+
+msgid "Earlier"
+msgstr "Раньше"
+
+msgid "Uploading…"
+msgstr "Загрузка…"
+
+msgid "Upload"
+msgstr "Загрузить"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Загрузите изображение SVG, PNG, JPG или WebP"
+
+msgid "Outline (theme default)"
+msgstr "Outline (по умолчанию в теме)"
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Sidebar and sign-in page"
+msgstr "Боковая панель и страница входа"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "The theme's icons"
+msgstr "Значки темы"
+
+msgid "Same as the logo"
+msgstr "Как логотип"
+
+msgid "App icon"
+msgstr "Значок приложения"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Вкладка, главный экран и приложение · все размеры создаются из одного изображения"
+
+msgid "Brand"
+msgstr "Бренд"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Используйте изображение SVG, PNG, JPG или WebP."
+
+msgid "Could not upload %s: %s"
+msgstr "Не удалось загрузить %s: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "Размер %s — %s; предел — %s."
+
+msgid "Backdrop"
+msgstr "Фоновое изображение"
+
+msgid "Picture"
+msgstr "Изображение"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "За всем окном, размытое под цветом страницы"
+
+msgid "Sidebar"
+msgstr "Боковая панель"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Закреплена, плавает над страницей или со страницей во врезке"
+
+msgid "Navbar"
+msgstr "Панель навигации"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Плавающие «таблетки» или панель вдоль верхнего края"
+
+msgid "Content width"
+msgstr "Ширина содержимого"
+
+msgid "Maximum width of the page content"
+msgstr "Максимальная ширина содержимого страницы"
+
+msgid "Blur"
+msgstr "Размытие"
+
+msgid "Page colour over it"
+msgstr "Цвет страницы поверх"
+
+msgid "Fill"
+msgstr "Заполнить"
+
+msgid "Fit"
+msgstr "Вписать"
+
+msgid "Stretch"
+msgstr "Растянуть"
+
+msgid "Tile"
+msgstr "Мозаика"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Тема, её настройки и загруженные изображения; LuCI возвращается на Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Добро пожаловать в %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Войдите, чтобы управлять %s %s."
+
+msgid "Redirecting"
+msgstr "Перенаправление"
+
+msgid "Loading view…"
+msgstr "Загрузка представления…"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "No password set!"
+msgstr "Пароль не задан!"
+
+msgid "Reveal/hide password"
+msgstr "Показать/скрыть пароль"
+
+msgid "Log in"
+msgstr "Войти"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Неверное имя пользователя и/или пароль! Повторите попытку."
+
+msgid "Device unreachable!"
+msgstr "Устройство недоступно!"
+
+msgid "Connection attempt failed"
+msgstr "Не удалось подключиться"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Пароль пока не задан: продолжите, а затем задайте его в разделе Система › Администрирование."
+
+msgid "Use the password of the router's root account."
+msgstr "Используйте пароль учётной записи root маршрутизатора."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Вы останетесь в системе, пока не выйдете."
+
+msgid "Docked"
+msgstr "Закреплена"
+
+msgid "Floating"
+msgstr "Плавающая"
+
+msgid "Inset"
+msgstr "Врезная"
+
+msgid "Pills"
+msgstr "«Таблетки»"
+
+msgid "Bar"
+msgstr "Панель"

@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Kontroluje každý den v %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Kontroluje %d. den každého měsíce v %s"
+
+msgid "Checks every %s at %s"
+msgstr "Kontroluje každý týden: %s v %s"
+
+msgid "Looking up the latest release…"
+msgstr "Vyhledávání nejnovějšího vydání…"
+
+msgid "Downloading the package…"
+msgstr "Stahování balíčku…"
+
+msgid "Installing…"
+msgstr "Instalace…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "Přepínání LuCI na Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "Přepínání LuCI zpět na Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Odebírání balíčku…"
+
+msgid "Deleting leftover files…"
+msgstr "Mazání zbývajících souborů…"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Another operation is still running."
+msgstr "Jiná operace stále probíhá."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Na tomto routeru nebyl nalezen ani opkg, ani apk."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Nebylo nalezeno žádné vydání. Zkontrolujte připojení routeru k internetu a zkuste to znovu."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "Nejnovější vydání neobsahuje balíček pro správce balíčků tohoto routeru."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "Vydání odkazuje na neočekávanou adresu pro stažení; nic nebylo nainstalováno."
+
+msgid "The package could not be downloaded."
+msgstr "Balíček se nepodařilo stáhnout."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Stažený balíček neodpovídá kontrolnímu součtu; nic nebylo nainstalováno."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Správce balíčků nemohl balíček nainstalovat. Viz protokol níže."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Správce balíčků nemohl balíček odebrat. Viz protokol níže."
+
+msgid "The operation could not be started."
+msgstr "Operaci se nepodařilo spustit."
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Updating Outline"
+msgstr "Aktualizace Outline"
+
+msgid "Uninstalling Outline"
+msgstr "Odinstalace Outline"
+
+msgid "Removing Outline completely"
+msgstr "Úplné odstranění Outline"
+
+msgid "Working…"
+msgstr "Pracuji…"
+
+msgid "The operation failed (%s)."
+msgstr "Operace selhala (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Kontrola aktualizací selhala."
+
+msgid "Reload"
+msgstr "Znovu načíst"
+
+msgid "Continue"
+msgstr "Pokračovat"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "no answer from the router"
+msgstr "router neodpovídá"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Automatické aktualizace se nepodařilo změnit: %s"
+
+msgid "Checking…"
+msgstr "Kontrola…"
+
+msgid "No release found"
+msgstr "Žádné vydání nenalezeno"
+
+msgid "Update available"
+msgstr "Je dostupná aktualizace"
+
+msgid "Up to date"
+msgstr "Aktuální"
+
+msgid "Not checked yet"
+msgstr "Zatím nezkontrolováno"
+
+msgid "Outline theme"
+msgstr "Motiv Outline"
+
+msgid "Outline Theme"
+msgstr "Motiv Outline"
+
+msgid "installed by hand"
+msgstr "nainstalováno ručně"
+
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "Inactive"
+msgstr "Neaktivní"
+
+msgid "Latest release"
+msgstr "Nejnovější vydání"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Používat Outline jako motiv LuCI"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Totéž jako Systém › Systém › Jazyk a vzhled."
+
+msgid "Automatic updates"
+msgstr "Automatické aktualizace"
+
+msgid "installs newer releases"
+msgstr "instaluje novější vydání"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Kontrolovat nová vydání podle plánu a instalovat je"
+
+msgid "Check"
+msgstr "Kontrolovat"
+
+msgid "Daily"
+msgstr "Denně"
+
+msgid "Weekly"
+msgstr "Týdně"
+
+msgid "Monthly"
+msgstr "Měsíčně"
+
+msgid "Package"
+msgstr "Balíček"
+
+msgid "Update to %s"
+msgstr "Aktualizovat na %s"
+
+msgid "Reinstall"
+msgstr "Přeinstalovat"
+
+msgid "Uninstall"
+msgstr "Odinstalovat"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Odinstalovat motiv Outline?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI se přepne zpět na Bootstrap a motiv bude odebrán. Nastavení vzhledu a brandingu zůstanou zachována, takže je opětovná instalace obnoví."
+
+msgid "Remove Outline completely"
+msgstr "Odstranit Outline úplně"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Odinstaluje motiv a smaže /etc/config/outline a nahrané obrázky značky; LuCI se přepne zpět na Bootstrap."
+
+msgid "Remove…"
+msgstr "Odstranit…"
+
+msgid "Remove Outline completely?"
+msgstr "Odstranit Outline úplně?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Motiv, jeho nastavení a všechny nahrané obrázky budou smazány. Tuto akci nelze vrátit zpět."
+
+msgid "Remove everything"
+msgstr "Odstranit vše"
+
+msgid "Package manager: %s"
+msgstr "Správce balíčků: %s"
+
+msgid "No package manager found"
+msgstr "Nebyl nalezen žádný správce balíčků"
+
+msgid "Last checked %s"
+msgstr "Naposledy zkontrolováno %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Služba nastavení neodpověděla. Znovu načtěte stránku; pokud problém přetrvá, restartujte rpcd."
+
+msgid "Theme"
+msgstr "Motiv"
+
+msgid "Check for updates"
+msgstr "Zkontrolovat aktualizace"
+
+msgid "Danger zone"
+msgstr "Nebezpečná zóna"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Světlý"
+
+msgid "Dark"
+msgstr "Tmavý"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Nepodařilo se uložit nastavení vzhledu: %s"
+
+msgid "Appearance"
+msgstr "Vzhled"
+
+msgid "Visual style"
+msgstr "Vizuální styl"
+
+msgid "Mode"
+msgstr "Režim"
+
+msgid "Navigation"
+msgstr "Navigace"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Postranní panel nebo plovoucí pilulky nahoře"
+
+msgid "Advanced"
+msgstr "Pokročilé"
+
+msgid "Reset to default"
+msgstr "Obnovit výchozí"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline je nainstalován, ale LuCI používá jiný motiv."
+
+msgid "Use Outline"
+msgstr "Použít Outline"
+
+msgid "Light theme"
+msgstr "Světlý motiv"
+
+msgid "Dark theme"
+msgstr "Tmavý motiv"
+
+msgid "Import %s theme"
+msgstr "Importovat motiv %s"
+
+msgid "Copy %s theme"
+msgstr "Kopírovat motiv %s"
+
+msgid "%s theme copied"
+msgstr "Motiv %s zkopírován"
+
+msgid "Could not copy to the clipboard"
+msgstr "Nepodařilo se zkopírovat do schránky"
+
+msgid "Accent"
+msgstr "Zvýraznění"
+
+msgid "Background"
+msgstr "Pozadí"
+
+msgid "Foreground"
+msgstr "Popředí"
+
+msgid "Font"
+msgstr "Písmo"
+
+msgid "Custom"
+msgstr "Vlastní"
+
+msgid "Installed fonts"
+msgstr "Nainstalovaná písma"
+
+msgid "Show installed fonts…"
+msgstr "Zobrazit nainstalovaná písma…"
+
+msgid "Use custom font value…"
+msgstr "Použít vlastní hodnotu písma…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Prohlížeč nepovolil čtení nainstalovaných písem."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Seznam CSS font-family. Písmo musí být nainstalováno v zařízení, na kterém LuCI prohlížíte; jinak se použije Geist."
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Vložte řetězec motivu zkopírovaný z jiného routeru (outline-theme-v1:…) nebo z Codexu (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Importovat motiv"
+
+msgid "Couldn’t import %s theme"
+msgstr "Motiv %s se nepodařilo importovat"
+
+msgid "%s theme imported"
+msgstr "Motiv %s importován"
+
+msgid "UI font size"
+msgstr "Velikost písma rozhraní"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Upravte základní velikost používanou v rozhraní LuCI"
+
+msgid "Content font size"
+msgstr "Velikost písma obsahu"
+
+msgid "Adjust the base size used for pages"
+msgstr "Upravte základní velikost používanou na stránkách"
+
+msgid "Code font size"
+msgstr "Velikost písma kódu"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Upravte základní velikost používanou pro kód, protokoly a editory konfigurace"
+
+msgid "Reduce motion"
+msgstr "Omezit animace"
+
+msgid "Reduce animations or match your system"
+msgstr "Omezit animace nebo se přizpůsobit systému"
+
+msgid "System"
+msgstr "Systém"
+
+msgid "On"
+msgstr "Zap."
+
+msgid "Off"
+msgstr "Vyp."
+
+msgid "Separate light and dark modes"
+msgstr "Samostatné světlý a tmavý režim"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Vyberte pro každý motiv, barvy a písmo"
+
+msgid "UI font style"
+msgstr "Styl písma rozhraní"
+
+msgid "Regular"
+msgstr "Běžné"
+
+msgid "Content font"
+msgstr "Písmo obsahu"
+
+msgid "Same as UI font"
+msgstr "Stejné jako písmo rozhraní"
+
+msgid "Code font"
+msgstr "Písmo kódu"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Branding"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Nahrávání selhalo (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Nahrávání selhalo"
+
+msgid "Generating the icons…"
+msgstr "Generování ikon…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Nepodařilo se uložit nastavení brandingu: %s"
+
+msgid "Earlier"
+msgstr "Dřívější"
+
+msgid "Uploading…"
+msgstr "Nahrávání…"
+
+msgid "Upload"
+msgstr "Nahrát"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Nahrajte obrázek SVG, PNG, JPG nebo WebP"
+
+msgid "Outline (theme default)"
+msgstr "Outline (výchozí motivu)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Postranní panel a přihlašovací stránka"
+
+msgid "Default"
+msgstr "Výchozí"
+
+msgid "The theme's icons"
+msgstr "Ikony motivu"
+
+msgid "Same as the logo"
+msgstr "Stejné jako logo"
+
+msgid "App icon"
+msgstr "Ikona aplikace"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Karta, domovská obrazovka a aplikace · všechny velikosti se vytvářejí z jednoho obrázku"
+
+msgid "Brand"
+msgstr "Značka"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Použijte obrázek SVG, PNG, JPG nebo WebP."
+
+msgid "Could not upload %s: %s"
+msgstr "Nepodařilo se nahrát %s: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s má velikost %s; limit je %s."
+
+msgid "Backdrop"
+msgstr "Pozadí obrazovky"
+
+msgid "Picture"
+msgstr "Obrázek"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Za celým oknem, rozmazané pod barvou stránky"
+
+msgid "Sidebar"
+msgstr "Postranní panel"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Ukotvený, plovoucí nad stránkou nebo se stránkou v rámečku"
+
+msgid "Navbar"
+msgstr "Navigační lišta"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Plovoucí pilulky nebo lišta podél horního okraje"
+
+msgid "Content width"
+msgstr "Šířka obsahu"
+
+msgid "Maximum width of the page content"
+msgstr "Maximální šířka obsahu stránky"
+
+msgid "Blur"
+msgstr "Rozmazání"
+
+msgid "Page colour over it"
+msgstr "Barva stránky přes něj"
+
+msgid "Fill"
+msgstr "Vyplnit"
+
+msgid "Fit"
+msgstr "Přizpůsobit"
+
+msgid "Stretch"
+msgstr "Roztáhnout"
+
+msgid "Tile"
+msgstr "Dlaždice"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Motiv, jeho nastavení a nahrané obrázky; LuCI se vrátí k Bootstrapu"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Vítejte v %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Přihlaste se a spravujte %s %s."
+
+msgid "Redirecting"
+msgstr "Přesměrování"
+
+msgid "Loading view…"
+msgstr "Načítání zobrazení…"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "No password set!"
+msgstr "Není nastaveno žádné heslo!"
+
+msgid "Reveal/hide password"
+msgstr "Zobrazit/skrýt heslo"
+
+msgid "Log in"
+msgstr "Přihlásit se"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Neplatné uživatelské jméno nebo heslo! Zkuste to prosím znovu."
+
+msgid "Device unreachable!"
+msgstr "Zařízení je nedostupné!"
+
+msgid "Connection attempt failed"
+msgstr "Pokus o připojení selhal"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Zatím není nastaveno žádné heslo: pokračujte a poté jej nastavte v Systém › Správa."
+
+msgid "Use the password of the router's root account."
+msgstr "Použijte heslo účtu root tohoto routeru."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Zůstanete přihlášeni, dokud se neodhlásíte."
+
+msgid "Docked"
+msgstr "Ukotvený"
+
+msgid "Floating"
+msgstr "Plovoucí"
+
+msgid "Inset"
+msgstr "Zapuštěný"
+
+msgid "Pills"
+msgstr "Pilulky"
+
+msgid "Bar"
+msgstr "Lišta"

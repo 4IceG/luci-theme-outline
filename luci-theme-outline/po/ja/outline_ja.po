@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "毎日 %s に確認します"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "毎月 %d 日の %s に確認します"
+
+msgid "Checks every %s at %s"
+msgstr "毎週確認します: %s の %s"
+
+msgid "Looking up the latest release…"
+msgstr "最新リリースを検索しています…"
+
+msgid "Downloading the package…"
+msgstr "パッケージをダウンロードしています…"
+
+msgid "Installing…"
+msgstr "インストールしています…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "LuCI を Outline に切り替えています…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "LuCI を Bootstrap に戻しています…"
+
+msgid "Removing the package…"
+msgstr "パッケージを削除しています…"
+
+msgid "Deleting leftover files…"
+msgstr "残りのファイルを削除しています…"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Another operation is still running."
+msgstr "別の操作がまだ実行中です。"
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "このルーターでは opkg も apk も見つかりませんでした。"
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "リリースが見つかりませんでした。ルーターのインターネット接続を確認して、もう一度お試しください。"
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "最新リリースには、このルーターのパッケージマネージャー用のパッケージがありません。"
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "リリースが予期しないダウンロードアドレスを指しています。何もインストールされませんでした。"
+
+msgid "The package could not be downloaded."
+msgstr "パッケージをダウンロードできませんでした。"
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "ダウンロードしたパッケージがチェックサムと一致しませんでした。何もインストールされませんでした。"
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "パッケージマネージャーがパッケージをインストールできませんでした。下のログを確認してください。"
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "パッケージマネージャーがパッケージを削除できませんでした。下のログを確認してください。"
+
+msgid "The operation could not be started."
+msgstr "操作を開始できませんでした。"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Updating Outline"
+msgstr "Outline を更新しています"
+
+msgid "Uninstalling Outline"
+msgstr "Outline をアンインストールしています"
+
+msgid "Removing Outline completely"
+msgstr "Outline を完全に削除しています"
+
+msgid "Working…"
+msgstr "処理中…"
+
+msgid "The operation failed (%s)."
+msgstr "操作に失敗しました (%s)。"
+
+msgid "Checking for updates failed."
+msgstr "更新の確認に失敗しました。"
+
+msgid "Reload"
+msgstr "再読み込み"
+
+msgid "Continue"
+msgstr "続行"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "no answer from the router"
+msgstr "ルーターから応答がありません"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "自動更新を変更できませんでした: %s"
+
+msgid "Checking…"
+msgstr "確認中…"
+
+msgid "No release found"
+msgstr "リリースが見つかりません"
+
+msgid "Update available"
+msgstr "更新があります"
+
+msgid "Up to date"
+msgstr "最新です"
+
+msgid "Not checked yet"
+msgstr "まだ確認していません"
+
+msgid "Outline theme"
+msgstr "Outline テーマ"
+
+msgid "Outline Theme"
+msgstr "Outline テーマ"
+
+msgid "installed by hand"
+msgstr "手動でインストール済み"
+
+msgid "Active"
+msgstr "有効"
+
+msgid "Inactive"
+msgstr "無効"
+
+msgid "Latest release"
+msgstr "最新リリース"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Outline を LuCI のテーマとして使用する"
+
+msgid "Same as System › System › Language and Style."
+msgstr "システム › システム › 言語とスタイルと同じ設定です。"
+
+msgid "Automatic updates"
+msgstr "自動更新"
+
+msgid "installs newer releases"
+msgstr "新しいリリースをインストールします"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "スケジュールに従って新しいリリースを確認し、インストールする"
+
+msgid "Check"
+msgstr "確認"
+
+msgid "Daily"
+msgstr "毎日"
+
+msgid "Weekly"
+msgstr "毎週"
+
+msgid "Monthly"
+msgstr "毎月"
+
+msgid "Package"
+msgstr "パッケージ"
+
+msgid "Update to %s"
+msgstr "%s に更新"
+
+msgid "Reinstall"
+msgstr "再インストール"
+
+msgid "Uninstall"
+msgstr "アンインストール"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Outline テーマをアンインストールしますか？"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI は Bootstrap に戻り、テーマは削除されます。外観とブランディングの設定は保持されるため、再インストールすると復元されます。"
+
+msgid "Remove Outline completely"
+msgstr "Outline を完全に削除"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "テーマをアンインストールし、/etc/config/outline とアップロードしたブランド画像を削除します。LuCI は Bootstrap に戻ります。"
+
+msgid "Remove…"
+msgstr "削除…"
+
+msgid "Remove Outline completely?"
+msgstr "Outline を完全に削除しますか？"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "テーマ、その設定、アップロードしたすべての画像が削除されます。この操作は元に戻せません。"
+
+msgid "Remove everything"
+msgstr "すべて削除"
+
+msgid "Package manager: %s"
+msgstr "パッケージマネージャー: %s"
+
+msgid "No package manager found"
+msgstr "パッケージマネージャーが見つかりません"
+
+msgid "Last checked %s"
+msgstr "最終確認: %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "設定サービスが応答しませんでした。ページを再読み込みしてください。解決しない場合は rpcd を再起動してください。"
+
+msgid "Theme"
+msgstr "テーマ"
+
+msgid "Check for updates"
+msgstr "更新を確認"
+
+msgid "Danger zone"
+msgstr "危険な操作"
+
+# appearance.js
+
+msgid "Light"
+msgstr "ライト"
+
+msgid "Dark"
+msgstr "ダーク"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "外観の設定を保存できません: %s"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "Visual style"
+msgstr "ビジュアルスタイル"
+
+msgid "Mode"
+msgstr "モード"
+
+msgid "Navigation"
+msgstr "ナビゲーション"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "サイドバー、または上部に浮かぶピル"
+
+msgid "Advanced"
+msgstr "詳細設定"
+
+msgid "Reset to default"
+msgstr "デフォルトに戻す"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline はインストールされていますが、LuCI は別のテーマを使用しています。"
+
+msgid "Use Outline"
+msgstr "Outline を使用"
+
+msgid "Light theme"
+msgstr "ライトテーマ"
+
+msgid "Dark theme"
+msgstr "ダークテーマ"
+
+msgid "Import %s theme"
+msgstr "%s テーマをインポート"
+
+msgid "Copy %s theme"
+msgstr "%s テーマをコピー"
+
+msgid "%s theme copied"
+msgstr "%s テーマをコピーしました"
+
+msgid "Could not copy to the clipboard"
+msgstr "クリップボードにコピーできませんでした"
+
+msgid "Accent"
+msgstr "アクセント"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Foreground"
+msgstr "前景"
+
+msgid "Font"
+msgstr "フォント"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Installed fonts"
+msgstr "インストール済みフォント"
+
+msgid "Show installed fonts…"
+msgstr "インストール済みフォントを表示…"
+
+msgid "Use custom font value…"
+msgstr "カスタムのフォント値を使用…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "ブラウザーがインストール済みフォントの読み取りを許可しませんでした。"
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "CSS の font-family リストです。LuCI を表示するデバイスにフォントがインストールされている必要があります。ない場合は Geist が使用されます。"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "別のルーター (outline-theme-v1:…) または Codex (codex-theme-v1:…) からコピーしたテーマ文字列を貼り付けてください。"
+
+msgid "Import theme"
+msgstr "テーマをインポート"
+
+msgid "Couldn’t import %s theme"
+msgstr "%s テーマをインポートできませんでした"
+
+msgid "%s theme imported"
+msgstr "%s テーマをインポートしました"
+
+msgid "UI font size"
+msgstr "UI のフォントサイズ"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "LuCI インターフェースで使用する基本サイズを調整します"
+
+msgid "Content font size"
+msgstr "コンテンツのフォントサイズ"
+
+msgid "Adjust the base size used for pages"
+msgstr "ページで使用する基本サイズを調整します"
+
+msgid "Code font size"
+msgstr "コードのフォントサイズ"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "コード、ログ、設定エディターで使用する基本サイズを調整します"
+
+msgid "Reduce motion"
+msgstr "視覚効果を減らす"
+
+msgid "Reduce animations or match your system"
+msgstr "アニメーションを減らす、またはシステムに合わせる"
+
+msgid "System"
+msgstr "システム"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Separate light and dark modes"
+msgstr "ライトモードとダークモードを個別に設定"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "それぞれにテーマ、色、フォントを選択します"
+
+msgid "UI font style"
+msgstr "UI のフォントスタイル"
+
+msgid "Regular"
+msgstr "標準"
+
+msgid "Content font"
+msgstr "コンテンツのフォント"
+
+msgid "Same as UI font"
+msgstr "UI のフォントと同じ"
+
+msgid "Code font"
+msgstr "コードのフォント"
+
+msgid "Contrast"
+msgstr "コントラスト"
+
+# branding.js
+
+msgid "Branding"
+msgstr "ブランディング"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "アップロードに失敗しました (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "アップロードに失敗しました"
+
+msgid "Generating the icons…"
+msgstr "アイコンを生成しています…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "ブランディングの設定を保存できません: %s"
+
+msgid "Earlier"
+msgstr "以前"
+
+msgid "Uploading…"
+msgstr "アップロード中…"
+
+msgid "Upload"
+msgstr "アップロード"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "SVG、PNG、JPG、WebP の画像をアップロードします"
+
+msgid "Outline (theme default)"
+msgstr "Outline (テーマのデフォルト)"
+
+msgid "Logo"
+msgstr "ロゴ"
+
+msgid "Sidebar and sign-in page"
+msgstr "サイドバーとログインページ"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "The theme's icons"
+msgstr "テーマのアイコン"
+
+msgid "Same as the logo"
+msgstr "ロゴと同じ"
+
+msgid "App icon"
+msgstr "アプリアイコン"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "タブ、ホーム画面、アプリ · すべてのサイズが 1 枚の画像から作成されます"
+
+msgid "Brand"
+msgstr "ブランド"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "SVG、PNG、JPG、WebP の画像を使用してください。"
+
+msgid "Could not upload %s: %s"
+msgstr "%s をアップロードできませんでした: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s は %s です。上限は %s です。"
+
+msgid "Backdrop"
+msgstr "背景画像"
+
+msgid "Picture"
+msgstr "画像"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "ウィンドウ全体の背面に、ページの色の下でぼかして表示"
+
+msgid "Sidebar"
+msgstr "サイドバー"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "固定、ページ上に浮かせる、またはページを内側に配置"
+
+msgid "Navbar"
+msgstr "ナビゲーションバー"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "浮かぶピル、または上部のバー"
+
+msgid "Content width"
+msgstr "コンテンツの幅"
+
+msgid "Maximum width of the page content"
+msgstr "ページコンテンツの最大幅"
+
+msgid "Blur"
+msgstr "ぼかし"
+
+msgid "Page colour over it"
+msgstr "その上に重ねるページの色"
+
+msgid "Fill"
+msgstr "塗りつぶし"
+
+msgid "Fit"
+msgstr "収める"
+
+msgid "Stretch"
+msgstr "引き伸ばし"
+
+msgid "Tile"
+msgstr "並べて表示"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "テーマ、その設定、アップロードした画像。LuCI は Bootstrap に戻ります"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "%s へようこそ"
+
+msgid "Log in to manage %s %s."
+msgstr "ログインして %s %s を管理します。"
+
+msgid "Redirecting"
+msgstr "リダイレクト中"
+
+msgid "Loading view…"
+msgstr "ビューを読み込んでいます…"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "No password set!"
+msgstr "パスワードが設定されていません！"
+
+msgid "Reveal/hide password"
+msgstr "パスワードの表示/非表示"
+
+msgid "Log in"
+msgstr "ログイン"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "ユーザー名またはパスワードが正しくありません。もう一度お試しください。"
+
+msgid "Device unreachable!"
+msgstr "デバイスに接続できません！"
+
+msgid "Connection attempt failed"
+msgstr "接続に失敗しました"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "パスワードがまだ設定されていません。続行してから、システム › 管理 で設定してください。"
+
+msgid "Use the password of the router's root account."
+msgstr "ルーターの root アカウントのパスワードを使用してください。"
+
+msgid "You'll stay signed in until you log out."
+msgstr "ログアウトするまでサインインしたままになります。"
+
+msgid "Docked"
+msgstr "固定"
+
+msgid "Floating"
+msgstr "フローティング"
+
+msgid "Inset"
+msgstr "インセット"
+
+msgid "Pills"
+msgstr "ピル"
+
+msgid "Bar"
+msgstr "バー"

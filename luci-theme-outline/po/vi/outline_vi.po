@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: vi\n"
+"Project-Id-Version: luci-theme-outline\n"
+"MIME-Version: 1.0\n"
+
+# package.js
+msgid "Checks every day at %s"
+msgstr "Kiểm tra mỗi ngày lúc %s"
+
+msgid "Checks on day %d of every month at %s"
+msgstr "Kiểm tra vào ngày %d hằng tháng lúc %s"
+
+msgid "Checks every %s at %s"
+msgstr "Kiểm tra mỗi tuần: %s lúc %s"
+
+msgid "Looking up the latest release…"
+msgstr "Đang tìm bản phát hành mới nhất…"
+
+msgid "Downloading the package…"
+msgstr "Đang tải gói xuống…"
+
+msgid "Installing…"
+msgstr "Đang cài đặt…"
+
+msgid "Switching LuCI to Outline…"
+msgstr "Đang chuyển LuCI sang Outline…"
+
+msgid "Switching LuCI back to Bootstrap…"
+msgstr "Đang chuyển LuCI về lại Bootstrap…"
+
+msgid "Removing the package…"
+msgstr "Đang gỡ gói…"
+
+msgid "Deleting leftover files…"
+msgstr "Đang xóa các tệp còn sót lại…"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Another operation is still running."
+msgstr "Một thao tác khác vẫn đang chạy."
+
+msgid "Neither opkg nor apk was found on this router."
+msgstr "Không tìm thấy opkg lẫn apk trên bộ định tuyến này."
+
+msgid "No release was found. Check the internet connection of the router and try again."
+msgstr "Không tìm thấy bản phát hành nào. Hãy kiểm tra kết nối internet của bộ định tuyến rồi thử lại."
+
+msgid "The latest release has no package for this router’s package manager."
+msgstr "Bản phát hành mới nhất không có gói cho trình quản lý gói của bộ định tuyến này."
+
+msgid "The release points at an unexpected download address; nothing was installed."
+msgstr "Bản phát hành trỏ đến một địa chỉ tải xuống không mong đợi; chưa có gì được cài đặt."
+
+msgid "The package could not be downloaded."
+msgstr "Không thể tải gói xuống."
+
+msgid "The downloaded package did not match its checksum; nothing was installed."
+msgstr "Gói đã tải không khớp với mã kiểm tra; chưa có gì được cài đặt."
+
+msgid "The package manager could not install the package. See the log below."
+msgstr "Trình quản lý gói không thể cài đặt gói. Xem nhật ký bên dưới."
+
+msgid "The package manager could not remove the package. See the log below."
+msgstr "Trình quản lý gói không thể gỡ gói. Xem nhật ký bên dưới."
+
+msgid "The operation could not be started."
+msgstr "Không thể bắt đầu thao tác."
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Updating Outline"
+msgstr "Đang cập nhật Outline"
+
+msgid "Uninstalling Outline"
+msgstr "Đang gỡ cài đặt Outline"
+
+msgid "Removing Outline completely"
+msgstr "Đang gỡ bỏ hoàn toàn Outline"
+
+msgid "Working…"
+msgstr "Đang xử lý…"
+
+msgid "The operation failed (%s)."
+msgstr "Thao tác thất bại (%s)."
+
+msgid "Checking for updates failed."
+msgstr "Kiểm tra bản cập nhật thất bại."
+
+msgid "Reload"
+msgstr "Tải lại"
+
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "no answer from the router"
+msgstr "bộ định tuyến không phản hồi"
+
+msgid "Automatic updates could not be changed: %s"
+msgstr "Không thể thay đổi cập nhật tự động: %s"
+
+msgid "Checking…"
+msgstr "Đang kiểm tra…"
+
+msgid "No release found"
+msgstr "Không tìm thấy bản phát hành"
+
+msgid "Update available"
+msgstr "Có bản cập nhật"
+
+msgid "Up to date"
+msgstr "Đã cập nhật mới nhất"
+
+msgid "Not checked yet"
+msgstr "Chưa kiểm tra"
+
+msgid "Outline theme"
+msgstr "Giao diện Outline"
+
+msgid "Outline Theme"
+msgstr "Giao diện Outline"
+
+msgid "installed by hand"
+msgstr "cài đặt thủ công"
+
+msgid "Active"
+msgstr "Đang bật"
+
+msgid "Inactive"
+msgstr "Không bật"
+
+msgid "Latest release"
+msgstr "Bản phát hành mới nhất"
+
+msgid "Use Outline as the LuCI theme"
+msgstr "Dùng Outline làm giao diện LuCI"
+
+msgid "Same as System › System › Language and Style."
+msgstr "Giống Hệ thống › Hệ thống › Ngôn ngữ và kiểu dáng."
+
+msgid "Automatic updates"
+msgstr "Cập nhật tự động"
+
+msgid "installs newer releases"
+msgstr "cài đặt các bản phát hành mới hơn"
+
+msgid "Check for new releases on a schedule and install them"
+msgstr "Kiểm tra bản phát hành mới theo lịch và cài đặt chúng"
+
+msgid "Check"
+msgstr "Kiểm tra"
+
+msgid "Daily"
+msgstr "Hằng ngày"
+
+msgid "Weekly"
+msgstr "Hằng tuần"
+
+msgid "Monthly"
+msgstr "Hằng tháng"
+
+msgid "Package"
+msgstr "Gói"
+
+msgid "Update to %s"
+msgstr "Cập nhật lên %s"
+
+msgid "Reinstall"
+msgstr "Cài đặt lại"
+
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+msgid "Uninstall the Outline theme?"
+msgstr "Gỡ cài đặt giao diện Outline?"
+
+msgid "LuCI switches back to Bootstrap and the theme is removed. Its appearance and branding settings are kept, so installing it again restores them."
+msgstr "LuCI chuyển về Bootstrap và giao diện bị gỡ bỏ. Cài đặt diện mạo và thương hiệu được giữ lại, nên cài đặt lại sẽ khôi phục chúng."
+
+msgid "Remove Outline completely"
+msgstr "Gỡ bỏ hoàn toàn Outline"
+
+msgid "Uninstalls the theme and deletes /etc/config/outline and the uploaded brand images; LuCI switches back to Bootstrap."
+msgstr "Gỡ cài đặt giao diện và xóa /etc/config/outline cùng các hình ảnh thương hiệu đã tải lên; LuCI chuyển về Bootstrap."
+
+msgid "Remove…"
+msgstr "Gỡ bỏ…"
+
+msgid "Remove Outline completely?"
+msgstr "Gỡ bỏ hoàn toàn Outline?"
+
+msgid "The theme, its settings and every uploaded image are deleted. This cannot be undone."
+msgstr "Giao diện, cài đặt của nó và mọi hình ảnh đã tải lên sẽ bị xóa. Không thể hoàn tác thao tác này."
+
+msgid "Remove everything"
+msgstr "Gỡ bỏ tất cả"
+
+msgid "Package manager: %s"
+msgstr "Trình quản lý gói: %s"
+
+msgid "No package manager found"
+msgstr "Không tìm thấy trình quản lý gói"
+
+msgid "Last checked %s"
+msgstr "Kiểm tra lần cuối: %s"
+
+msgid "The settings service did not answer. Reload the page; if it persists, restart rpcd."
+msgstr "Dịch vụ cài đặt không phản hồi. Hãy tải lại trang; nếu vẫn lỗi, hãy khởi động lại rpcd."
+
+msgid "Theme"
+msgstr "Giao diện"
+
+msgid "Check for updates"
+msgstr "Kiểm tra bản cập nhật"
+
+msgid "Danger zone"
+msgstr "Vùng nguy hiểm"
+
+# appearance.js
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Dark"
+msgstr "Tối"
+
+msgid "Unable to save the appearance settings: %s"
+msgstr "Không thể lưu cài đặt diện mạo: %s"
+
+msgid "Appearance"
+msgstr "Diện mạo"
+
+msgid "Visual style"
+msgstr "Kiểu hiển thị"
+
+msgid "Mode"
+msgstr "Chế độ"
+
+msgid "Navigation"
+msgstr "Điều hướng"
+
+msgid "Sidebar, or floating pills along the top"
+msgstr "Thanh bên hoặc các viên thuốc nổi ở phía trên"
+
+msgid "Advanced"
+msgstr "Nâng cao"
+
+msgid "Reset to default"
+msgstr "Đặt lại về mặc định"
+
+msgid "Outline is installed, but LuCI is using a different theme."
+msgstr "Outline đã được cài đặt, nhưng LuCI đang dùng giao diện khác."
+
+msgid "Use Outline"
+msgstr "Dùng Outline"
+
+msgid "Light theme"
+msgstr "Giao diện sáng"
+
+msgid "Dark theme"
+msgstr "Giao diện tối"
+
+msgid "Import %s theme"
+msgstr "Nhập giao diện %s"
+
+msgid "Copy %s theme"
+msgstr "Sao chép giao diện %s"
+
+msgid "%s theme copied"
+msgstr "Đã sao chép giao diện %s"
+
+msgid "Could not copy to the clipboard"
+msgstr "Không thể sao chép vào clipboard"
+
+msgid "Accent"
+msgstr "Màu nhấn"
+
+msgid "Background"
+msgstr "Nền"
+
+msgid "Foreground"
+msgstr "Nền trước"
+
+msgid "Font"
+msgstr "Phông chữ"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Installed fonts"
+msgstr "Phông chữ đã cài đặt"
+
+msgid "Show installed fonts…"
+msgstr "Hiện các phông chữ đã cài đặt…"
+
+msgid "Use custom font value…"
+msgstr "Dùng giá trị phông chữ tùy chỉnh…"
+
+msgid "The browser did not allow reading installed fonts."
+msgstr "Trình duyệt không cho phép đọc các phông chữ đã cài đặt."
+
+msgid "A CSS font-family list. The font must be installed on the device viewing LuCI; otherwise Geist is used."
+msgstr "Danh sách font-family của CSS. Phông chữ phải được cài đặt trên thiết bị xem LuCI; nếu không, Geist sẽ được dùng."
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Paste a theme string copied from another router (outline-theme-v1:…) or from Codex (codex-theme-v1:…)."
+msgstr "Dán chuỗi giao diện được sao chép từ bộ định tuyến khác (outline-theme-v1:…) hoặc từ Codex (codex-theme-v1:…)."
+
+msgid "Import theme"
+msgstr "Nhập giao diện"
+
+msgid "Couldn’t import %s theme"
+msgstr "Không thể nhập giao diện %s"
+
+msgid "%s theme imported"
+msgstr "Đã nhập giao diện %s"
+
+msgid "UI font size"
+msgstr "Cỡ chữ giao diện"
+
+msgid "Adjust the base size used for the LuCI interface"
+msgstr "Điều chỉnh cỡ cơ sở dùng cho giao diện LuCI"
+
+msgid "Content font size"
+msgstr "Cỡ chữ nội dung"
+
+msgid "Adjust the base size used for pages"
+msgstr "Điều chỉnh cỡ cơ sở dùng cho các trang"
+
+msgid "Code font size"
+msgstr "Cỡ chữ mã"
+
+msgid "Adjust the base size used for code, logs and config editors"
+msgstr "Điều chỉnh cỡ cơ sở dùng cho mã, nhật ký và trình chỉnh sửa cấu hình"
+
+msgid "Reduce motion"
+msgstr "Giảm chuyển động"
+
+msgid "Reduce animations or match your system"
+msgstr "Giảm hiệu ứng hoặc theo hệ thống của bạn"
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Separate light and dark modes"
+msgstr "Chế độ sáng và tối riêng biệt"
+
+msgid "Choose a theme, colors, and font for each"
+msgstr "Chọn giao diện, màu sắc và phông chữ cho từng chế độ"
+
+msgid "UI font style"
+msgstr "Kiểu phông chữ giao diện"
+
+msgid "Regular"
+msgstr "Thường"
+
+msgid "Content font"
+msgstr "Phông chữ nội dung"
+
+msgid "Same as UI font"
+msgstr "Giống phông chữ giao diện"
+
+msgid "Code font"
+msgstr "Phông chữ mã"
+
+msgid "Contrast"
+msgstr "Độ tương phản"
+
+# branding.js
+
+msgid "Branding"
+msgstr "Thương hiệu"
+
+msgid "Upload failed (HTTP %s)"
+msgstr "Tải lên thất bại (HTTP %s)"
+
+msgid "Upload failed"
+msgstr "Tải lên thất bại"
+
+msgid "Generating the icons…"
+msgstr "Đang tạo các biểu tượng…"
+
+msgid "Unable to save the branding settings: %s"
+msgstr "Không thể lưu cài đặt thương hiệu: %s"
+
+msgid "Earlier"
+msgstr "Trước đó"
+
+msgid "Uploading…"
+msgstr "Đang tải lên…"
+
+msgid "Upload"
+msgstr "Tải lên"
+
+msgid "Upload an SVG, PNG, JPG or WebP picture"
+msgstr "Tải lên hình ảnh SVG, PNG, JPG hoặc WebP"
+
+msgid "Outline (theme default)"
+msgstr "Outline (mặc định của giao diện)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Sidebar and sign-in page"
+msgstr "Thanh bên và trang đăng nhập"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "The theme's icons"
+msgstr "Các biểu tượng của giao diện"
+
+msgid "Same as the logo"
+msgstr "Giống logo"
+
+msgid "App icon"
+msgstr "Biểu tượng ứng dụng"
+
+msgid "Tab, home screen and app · every size is made from one picture"
+msgstr "Thẻ, màn hình chính và ứng dụng · mọi kích thước đều được tạo từ một hình ảnh"
+
+msgid "Brand"
+msgstr "Thương hiệu"
+
+msgid "Use an SVG, PNG, JPG or WebP picture."
+msgstr "Hãy dùng hình ảnh SVG, PNG, JPG hoặc WebP."
+
+msgid "Could not upload %s: %s"
+msgstr "Không thể tải lên %s: %s"
+
+msgid "%s is %s; the limit is %s."
+msgstr "%s có dung lượng %s; giới hạn là %s."
+
+msgid "Backdrop"
+msgstr "Ảnh nền"
+
+msgid "Picture"
+msgstr "Hình ảnh"
+
+msgid "Behind the whole window, blurred under the page colour"
+msgstr "Phía sau toàn bộ cửa sổ, làm mờ dưới màu của trang"
+
+msgid "Sidebar"
+msgstr "Thanh bên"
+
+msgid "Docked, floating on the page, or the page inset"
+msgstr "Cố định, nổi trên trang hoặc thụt trang vào trong"
+
+msgid "Navbar"
+msgstr "Thanh điều hướng"
+
+msgid "Floating pills, or a bar along the top"
+msgstr "Các viên thuốc nổi hoặc một thanh dọc phía trên"
+
+msgid "Content width"
+msgstr "Chiều rộng nội dung"
+
+msgid "Maximum width of the page content"
+msgstr "Chiều rộng tối đa của nội dung trang"
+
+msgid "Blur"
+msgstr "Làm mờ"
+
+msgid "Page colour over it"
+msgstr "Màu của trang phủ lên trên"
+
+msgid "Fill"
+msgstr "Lấp đầy"
+
+msgid "Fit"
+msgstr "Vừa khít"
+
+msgid "Stretch"
+msgstr "Kéo giãn"
+
+msgid "Tile"
+msgstr "Lát gạch"
+
+msgid "The theme, its settings and uploaded images, LuCI goes back to Bootstrap"
+msgstr "Giao diện, cài đặt của nó và các hình ảnh đã tải lên; LuCI quay về Bootstrap"
+
+# sysauth.ut
+
+msgid "Welcome to %s"
+msgstr "Chào mừng đến với %s"
+
+msgid "Log in to manage %s %s."
+msgstr "Đăng nhập để quản lý %s %s."
+
+msgid "Redirecting"
+msgstr "Đang chuyển hướng"
+
+msgid "Loading view…"
+msgstr "Đang tải chế độ xem…"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "No password set!"
+msgstr "Chưa đặt mật khẩu!"
+
+msgid "Reveal/hide password"
+msgstr "Hiện/ẩn mật khẩu"
+
+msgid "Log in"
+msgstr "Đăng nhập"
+
+msgid "Invalid username and/or password! Please try again."
+msgstr "Tên người dùng và/hoặc mật khẩu không hợp lệ! Vui lòng thử lại."
+
+msgid "Device unreachable!"
+msgstr "Không thể kết nối tới thiết bị!"
+
+msgid "Connection attempt failed"
+msgstr "Thử kết nối thất bại"
+
+msgid "No password is set yet: continue, then set one under System › Administration."
+msgstr "Chưa đặt mật khẩu: hãy tiếp tục, rồi đặt mật khẩu tại Hệ thống › Quản trị."
+
+msgid "Use the password of the router's root account."
+msgstr "Dùng mật khẩu của tài khoản root trên bộ định tuyến."
+
+msgid "You'll stay signed in until you log out."
+msgstr "Bạn sẽ vẫn đăng nhập cho đến khi đăng xuất."
+
+msgid "Docked"
+msgstr "Cố định"
+
+msgid "Floating"
+msgstr "Nổi"
+
+msgid "Inset"
+msgstr "Thụt vào"
+
+msgid "Pills"
+msgstr "Viên thuốc"
+
+msgid "Bar"
+msgstr "Thanh"
